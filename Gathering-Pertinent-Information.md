@@ -3,3 +3,4 @@ It`s a robot which reduces manual work to a certain extent and increases the eff
 These robots are used in many places in a large scale. Some of the places are: Cargo Industries,Automobile Industries,Ship Building Industry.etc.
 
 
+
