@@ -26,6 +26,4 @@ It is basically a robot which picks an object and place is in the desired place.
                          
                               Table 1 information collected by various sources_
           
-            # SI NO|components or parts used|mechanism /working principle identified|links|
-              -----|------------------------|---------------------------------------|-----|
- 
+          
