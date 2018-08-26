@@ -23,4 +23,9 @@ It is basically a robot which picks an object and place is in the desired place.
 13.PCB
 14.LED
 15.Push Button
-
+                         
+                              Table 1 information collected by various sources_
+          
+            # SI NO|components or parts used|mechanism /working principle identified|links|
+              -----|------------------------|---------------------------------------|-----|
+ 
