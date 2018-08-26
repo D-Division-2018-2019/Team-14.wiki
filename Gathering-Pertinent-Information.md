@@ -79,9 +79,13 @@ The basic work in this Robot is done by the joints.These joints are similar to h
 Degree of Freedom refers to the linear or rotational motion of the joints.
 Degree of Movement implies to the number of axis the body can be moved.
 In a basic pick and place robot,tow bodies are moving along the base with the help of rotary joint.Rotary joint gives 360 Degree axes.
+
 1.The base of the robot is attached to the wheels to give it a linear motion.
+
 2.The 1st rigid body is fixed,which supports the 2nd rigid body with the help of End Effectors.
+
 3.The 2nd rigid body provides degree of movement in all the 3 axes.
+
 4.The End Effectors should have all the 6 Degree of Freedom.
 
 As a whole the working can be summarised as follows:-
