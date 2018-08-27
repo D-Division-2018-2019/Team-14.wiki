@@ -1,5 +1,7 @@
-Introduction
-PICK AND PLACE ROBOT
+**# Introduction**
+
+_**PICK AND PLACE ROBOT**_
+
 A PICK AND PLACE ROBOT is a robot which picks up the object from one place and places it to the desired place as per the user`s commands. These type of robots are widely used in Defence, Medical and Industries.
 
 _**SOME EXISTING SOLUTIONS(1)**_
@@ -17,7 +19,7 @@ _**BENEFITS OF PICK AND PLACE ROBOTS:-**_
 4.2D vision is flexible and easy to adapt.
 
 
-APPLICTAIONS OF PICK AND PLACE ROBOTS:-
+**APPLICTAIONS OF PICK AND PLACE ROBOTS:-**
 
 1.Fast Assembly
 
@@ -42,14 +44,24 @@ _**SOME EXISTING SOLUTIONS(2)**_
 At the transmitting end using android application device ,commands are sent to the  receiver to control the movement of the robot either to move forward, backward and left or right .etc.
 At the receiving end 4 motors are interfaced to the microcontroller where two of them are used for the arm and gripper movement of the robot while the other two motors are used for the body movements. The android application device transmitter acts as a remote control(RC) which has an advantage of adequate range, while the receiver  end  Bluetooth device is fed to the microcontroller to drive the DC Motor via motor drive IC. Remote operation could be achieved by a smartphone/Tablets. Etc. The main advantage of this robot is its soft gripping arm that is designed to avoid extra pressure on the object for the reason of safety. Further the project could be enhanced by  fixing it with a camera so that the person controlling it can remotely gain access to the gripper arm.
 
-1.DC motor                                                                                                 2.Diodes                                                                                                         2.Assembly Language
-3.Bluetooth module                                                                                   
-4.LED
-5.Capacitors
-6.Resistors
-7.Voltage Regulators
-8.Battery
-9.Microcontrollers
+1.DC motor              
+                                                                                                                                                                                          
+
+2.Bluetooth module 
+                                                                                  
+3.LED
+
+4.Capacitors
+
+5.Resistors
+
+6.Voltage Regulators
+
+7.Battery
+
+8.Microcontrollers
+
+9.Diodes
 
 _**SOME EXISTING SOLUTIONS(3)**_
 
@@ -87,7 +99,9 @@ _**Project Implementation:-**_
 
 
 _**SOFTWARE REQUIREMENTS:-**_
-Keil Uvision3
+
+Keil Uvision3 
+
 Embedded C Language
 
 
