@@ -28,9 +28,9 @@ Sl.no|Objectives|
 4.|Should have defined Maximum weight|
 
                      Pair-wise comparison chart(PCC)
-Objectives| Dimensions| Wireless| Box size | Maximum weight|
-----------|-----------|---------|----------|---------------|
-Dimensions| ****      |         |          |               |
-Wireless|             | ****    |          |               |
-Box size|             |         | ****     |               |
-Maximum weight|       |         |          |   ****        |  
+Objectives| Dimensions| Wireless| Box size | Maximum weight| score|
+----------|-----------|---------|----------|---------------|-----|
+Dimensions| ****      |  0      |   0      |    1          |1    |
+Wireless|  1          | ****    |  0       |    1          |2    |
+Box size|  1         | 1       | ****     |  0            | 2    |
+Maximum weight|  0    |0        | 0        |   ****        |0    |
