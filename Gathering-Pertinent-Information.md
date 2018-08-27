@@ -1,3 +1,95 @@
+Introduction
+PICK AND PLACE ROBOT
+A PICK AND PLACE ROBOT is a robot which picks up the object from one place and places it to the desired place as per the user`s commands. These type of robots are widely used in Defence, Medical and Industries.
+
+_**SOME EXISTING SOLUTIONS(1)**_
+
+High speed pick and place robot can be mounted on a stand to allow the robot to access their entire workspace. Product will enter the robotic envelope after it`s orientation is identified by and upstream vision system. Using a custom end of the arm tool, the product will be picked and placed  by the robot at the desired location. Product can pass/fail inspection based on the customer designed specifications.
+
+_**BENEFITS OF PICK AND PLACE ROBOTS:-**_
+
+1.Automates to processes that involve fast moving conveyor belts.
+
+2.Provides fast output.
+
+3.Eliminates fixtures therefore reduces the cost.
+
+4.2D vision is flexible and easy to adapt.
+
+
+APPLICTAIONS OF PICK AND PLACE ROBOTS:-
+
+1.Fast Assembly
+
+2.Inspection and quality control
+
+3.Fast Packaging
+
+4.Fast sorting
+
+_**SPECIFICATIONS OF PICK AND PLACE ROBOT:-**_
+
+1.Vision can identify more than 100 products on the belts
+
+2.High picking and placing accuracy is maintained
+
+3.Vision sensors are stationary-mounted
+
+4.Robotic system interfaces with PLC.
+
+_**SOME EXISTING SOLUTIONS(2)**_
+
+At the transmitting end using android application device ,commands are sent to the  receiver to control the movement of the robot either to move forward, backward and left or right .etc.
+At the receiving end 4 motors are interfaced to the microcontroller where two of them are used for the arm and gripper movement of the robot while the other two motors are used for the body movements. The android application device transmitter acts as a remote control(RC) which has an advantage of adequate range, while the receiver  end  Bluetooth device is fed to the microcontroller to drive the DC Motor via motor drive IC. Remote operation could be achieved by a smartphone/Tablets. Etc. The main advantage of this robot is its soft gripping arm that is designed to avoid extra pressure on the object for the reason of safety. Further the project could be enhanced by  fixing it with a camera so that the person controlling it can remotely gain access to the gripper arm.
+
+1.DC motor                                                                                                 2.Diodes                                                                                                         2.Assembly Language
+3.Bluetooth module                                                                                   
+4.LED
+5.Capacitors
+6.Resistors
+7.Voltage Regulators
+8.Battery
+9.Microcontrollers
+
+_**SOME EXISTING SOLUTIONS(3)**_
+
+
+The robot that we build will have a robotic arm integrated with it and actuation of the robotic arm is done with help of the DC Motors and it receives commands from the user through RF Remote. An RF module will be integrated on the robot and will receive commands through MC 8051 microcontroller. You will program the microcontroller in such a way that on receiving commands from the user, the robot can move in all the directions and also can stop for pick and place accordingly.
+In total there will be 4 motors and the user can control all the motors by sending out commands through RF Remote.
+
+
+_**Project Description:-**_
+
+**AT89S52**- It is a low power, high performance CMOS-8 bit microcontroller. This microcontroller is powerful and has high flexibility and cost effective solution to many embedded control applications.
+
+**L293D**-It is a quadruple high current half-driver. It is designed to provide bidirectional drive current up to 600mA  at a voltage ranging from 4.5v-36v. It is mainly used to drive inductive loads.
+
+**DC Motors**- This is an electric machine which converts electrical energy into mechanical energy. This is a most commonly used actuation device.
+
+**RF Module**-The module has 2 units which acts as the transmitter and receiver. It receives signal from the user and actuates it accordingly.
+End Effector-It is the portion of the robotic arm which is connected to facilitate the gripping and handling of the objects. This can follow the analogy of the human arm.
+
+_**Project Implementation:-**_
+
+1.	The robot has joints that are analogous to the human joints and are used to join two rigid bodies.
+
+2.	This robot consist of two rigid bodies on the moving robot and are connected by the rotary joint.
+
+3.	The bottom base acts as a chassis and is embedded to the wheels to enable linear movement.
+
+4.	The first rigid body is fixed to the base and connects second rigid body to the end effector. The second rigid body is provided to move along the three axes and has three degree of freedom. And the end effector is used to provide six degree of freedom.
+
+5.	The transistor consist of the keypad that is interfaced with the 8051 microcontroller and whenever the button is pressed, the decimal format is converted to 4 binary digits and the parallel output is applied to the coder.
+
+6.	The encoder coverts parallel data to serial data and sent to the transmitter, which is then transmitted to antenna.
+
+7.	The receiver side contains the decoder that converts the received command in serial data to parallel data and gives the data to the microcontroller. Based on the commands appropriate input signals will be given to the motor drivers to drive the respective motor.
+
+
+_**SOFTWARE REQUIREMENTS:-**_
+Keil Uvision3
+Embedded C Language
+
 
 
 
