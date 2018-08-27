@@ -19,7 +19,8 @@ Sl.no|Questions such as|This question helps the designer to|
 9.|What special features are needed?|Estimated functions    |   
 
 
-                      Identify client's objectives 
+**1.1  Identify client's objectives**
+
 Sl.no|Objectives|
 -----|----------|
 1.|Must have specific Dimensions|
@@ -27,10 +28,36 @@ Sl.no|Objectives|
 3.|Must have specified Box size|
 4.|Should have defined Maximum weight|
 
-                     Pair-wise comparison chart(PCC)
+_**Pair-wise comparison chart(PCC)**_
+
 Objectives| Dimensions| Wireless| Box size | Maximum weight| score|
 ----------|-----------|---------|----------|---------------|-----|
 Dimensions| ****      |  0      |   0      |    1          |1    |
 Wireless|  1          | ****    |  0       |    1          |2    |
 Box size|  1         | 1       | ****     |  0            | 2    |
 Maximum weight|  0    |0        | 0        |   ****        |0    |
+
+_Based on the information gathered through interaction with client,initial survey and completing phase 1.1 the problem definition is formulated as follows _
+
+_**problem definition version1.1**_
+
+Design a pick and place robot which has specific dimensions ,which is wireless, has defined size of the boxes that must be lifted by the robot,having minimum weight.
+
+_**1.3 Identify constraints **_
+
+1.maximum cost should be 4000
+
+_**problem definition version 1.2**_
+
+Design a pick and place robot who cost is not more than 4000.
+
+_**1.3 Establish functions **_
+
+1.The robot msut have certain special features.
+
+2.The robot should have safety features.
+
+_**Problem definition version 1.3**_
+
+Design a pick and place robot which must have certain special features,should have safety features 
+
