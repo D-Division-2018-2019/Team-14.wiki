@@ -105,6 +105,28 @@ Keil Uvision3
 Embedded C Language
 
 
+_**COMPONENTS OF PICK AND PLACE ROBOT**_
+
+1._**DC MOTORS**_:  This is very commonly used in robotics. DC motor can rotate in both direction depending upon the polarity of the current through the motor .These motors have free running torque and ideally zero. There motors have high speed which can be reduced with the help of gears.
+
+![DC motor]![](https://www.motiondynamics.com.au/images/magictoolbox_cache/80543c918ed05ba09145ba56f4b3651f/3/0/30649/original/1865431272/25w_gpg_motor_front_forward.jpg)
+_**2.GRIPPER ARM**_: The gripper module is a state of the art robotic arm which can be used in various pick and place robots . it works on the DC Motor
+Change in rotation and rotation and direction of he DC Motors,generate open and close action .
+The DC Mtor can be easily controlled with help of DPDT switch or with the help of any microcontroller .
+
+![Gripper arm]
+
+_**3.LIFTER ASSEMBLY**_:It is made from laser cut metal and acrylic. There is an wormgear and spur gear assembly which is attached with the provid torque so that gripper can pick and lift the load.
+
+_**4.TRACK WHEEL**_: track wheel is a circular wheel with a rubber grip fastened on DC Motor shaft by screw.Track wheel provide helping movement of the robot in any direction.
+
+_**5.WORM DRIVE**_: Worm drive is a gear arrangement in which a worm meshed with a worm gear (which is similar in appearance to a spur gear,and is also called worm wheel).
+
+_**6.CHESSIS**_: A chasis consists of a intenal framework that supports a manmade object in its construction and use. It is analogous to an animals skeleton. An example of a  chasis is underpart of a motor vehicle, consisting of a framework (on which the body is mounted).here metallic chessis is used.1
+
+_**7.POWER SUPPLY**_:To provide energy to DC Motor for movement of robot a battery of dc is used .
+
+
 
 
 
