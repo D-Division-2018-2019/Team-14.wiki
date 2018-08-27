@@ -43,7 +43,7 @@ _**problem definition version1.1**_
 
 Design a pick and place robot which has specific dimensions ,which is wireless, has defined size of the boxes that must be lifted by the robot,having minimum weight.
 
-_**1.3 Identify constraints **_
+**1.3 Identify constraints**
 
 1.maximum cost should be 4000
 
@@ -51,7 +51,7 @@ _**problem definition version 1.2**_
 
 Design a pick and place robot who cost is not more than 4000.
 
-_**1.3 Establish functions **_
+**1.3 Establish functions**
 
 1.The robot msut have certain special features.
 
