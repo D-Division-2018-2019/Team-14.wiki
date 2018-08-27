@@ -182,4 +182,41 @@ PORTALS LINKS FOR PICK AND PLACE ROBOT
 
 18.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=23&cad=rja&uact=8&ved=2ahUKEwj1rezL2YzdAhXCrY8KHSqMC544ChAWMAx6BAgBEAE&url=https%3A%2F%2Fthestempedia.com%2Fproject%2Fpick-place-robotic-arm%2F&usg=AOvVaw2w49vRzUFAgcuH9bR0bIzd
 
+19.https://www.elprocus.com/pick-n-place-robot/
+
+20.https://www.bastiansolutions.com/solutions/technology/industrial-robotics/industrial-robotic-solutions/pick-and-place
+
+21.http://www.edgefxkits.com/pick-n-place-robotic-arm-and-movement-controlled-by-android-wirelessly
+
+22.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=14&cad=rja&uact=8&ved=2ahUKEwi9-YLm14zdAhWJPY8KHd76A9AQFjANegQIBhAB&url=https%3A%2F%2Fwww.engineersgarage.com%2Fcontribution%2Fcell-phone-controlled-pick-and-place-robot&usg=AOvVaw0vzRpp9YMClR-Ftp7sbL1T
+
+23.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=15&cad=rja&uact=8&ved=2ahUKEwi9-YLm14zdAhWJPY8KHd76A9AQFjAOegQICRAB&url=https%3A%2F%2Fwww.robots.com%2Fapplications%2Fpick-and-place&usg=AOvVaw0PpM6Ey1CzmkbLepVmmwVp
+
+24.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=16&cad=rja&uact=8&ved=2ahUKEwi9-YLm14zdAhWJPY8KHd76A9AQFjAPegQIAxAB&url=https%3A%2F%2Fwww.skyfilabs.com%2Fproject-ideas%2Fpick-and-place-robot-vehicle&usg=AOvVaw0VKA8b9S04wcKNcdTJjfp3
+
+25.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=17&cad=rja&uact=8&ved=2ahUKEwi9-YLm14zdAhWJPY8KHd76A9AQFjAQegQIABAB&url=http%3A%2F%2Fnevonprojects.com%2Fremote-controlled-pick-place-robotic-vehicle%2F&usg=AOvVaw0Gev2NohrSisFIM2hxXE-t
+
+26.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&cad=rja&uact=8&ved=2ahUKEwiNwbyY2YzdAhXMqY8KHSANAWIQFjACegQICRAB&url=https%3A%2F%2Fwww.instructables.com%2Fid%2FArduino-Pick-N-Place-Android-Robot%2F&usg=AOvVaw0Yz3jcdlc1qJ4GcJs12LLS
+
+27.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&cad=rja&uact=8&ved=2ahUKEwiNwbyY2YzdAhXMqY8KHSANAWIQFjADegQIBBAC&url=http%3A%2F%2Fijsetr.org%2Fwp-content%2Fuploads%2F2017%2F12%2FIJSETR-VOL-6-ISSUE-12-1568-1573.pdf&usg=AOvVaw2Rv_ZPHzwP92QR-qu0XkJn
+
+28.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=6&cad=rja&uact=8&ved=2ahUKEwiNwbyY2YzdAhXMqY8KHSANAWIQFjAFegQIBhAB&url=https%3A%2F%2Fwww.hackster.io%2Fs_r-tronics%2Fpick-and-place-app-control-robot-a8acb2&usg=AOvVaw2T3aq-5Og6NekKVOQMkZ4K
+
+29.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=7&cad=rja&uact=8&ved=2ahUKEwiNwbyY2YzdAhXMqY8KHSANAWIQFjAGegQIBRAB&url=https%3A%2F%2Fcreate.arduino.cc%2Fprojecthub%2Fprojects%2Ftags%2Frobot%3Fpage%3D7&usg=AOvVaw1AOwzo81PaojOwV_P1TQ7C
+
+30.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=8&cad=rja&uact=8&ved=2ahUKEwiNwbyY2YzdAhXMqY8KHSANAWIQFjAHegQICBAB&url=https%3A%2F%2Fwww.elementzonline.com%2Fbluetooth-controlled-pick-place-robot-arduino-and-android-app-based-368&usg=AOvVaw1-Hz-aGfrC8BdTbMFzGUkJ
+
+31.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=9&cad=rja&uact=8&ved=2ahUKEwiNwbyY2YzdAhXMqY8KHSANAWIQFjAIegQIAhAB&url=http%3A%2F%2Fmicrocontrollerslab.com%2Fpick-place-multi-axis-robotic-arm-arduino%2F&usg=AOvVaw0kHyPogK2ctbDJ4oPpHEAF
+
+32.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=21&cad=rja&uact=8&ved=2ahUKEwiNwbyY2YzdAhXMqY8KHSANAWIQFjAUegQIBxAB&url=https%3A%2F%2Fcircuitdigest.com%2Fmicrocontroller-projects%2Fdiy-arduino-robotic-arm-tutorial&usg=AOvVaw2YueqArpz78nGwUAo5dQpG
+
+33.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=13&cad=rja&uact=8&ved=2ahUKEwj1rezL2YzdAhXCrY8KHSqMC544ChAWMAJ6BAgIEAE&url=https%3A%2F%2Fwww.researchgate.net%2Fpublication%2F316611175_Pick_and_Place_Robotic_Arm_Implementation_Using_Arduino&usg=AOvVaw2Cz5uFx77vFn-APsBjRV4F
+
+34.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=21&cad=rja&uact=8&ved=2ahUKEwj1rezL2YzdAhXCrY8KHSqMC544ChAWMAp6BAgDEAE&url=http%3A%2F%2Fwww.electronics-lab.com%2Farduino-pick-n-place-android-robot%2F&usg=AOvVaw1P3NJqewj6f8QGO4rDQBkF
+
+35.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=22&cad=rja&uact=8&ved=2ahUKEwj1rezL2YzdAhXCrY8KHSqMC544ChAWMAt6BAgCEAI&url=https%3A%2F%2Fwww.ijareeie.com%2Fupload%2F2015%2Fapril%2F55_19_Wireless.pdf&usg=AOvVaw0vXHp9kPR3LyZ-rekG4DI_
+
+36.https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=23&cad=rja&uact=8&ved=2ahUKEwj1rezL2YzdAhXCrY8KHSqMC544ChAWMAx6BAgBEAE&url=https%3A%2F%2Fthestempedia.com%2Fproject%2Fpick-place-robotic-arm%2F&usg=AOvVaw2w49vRzUFAgcuH9bR0bIzd
+
+
 
