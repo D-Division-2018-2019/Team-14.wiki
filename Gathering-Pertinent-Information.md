@@ -52,6 +52,26 @@ SL.no|Components or Parts used|Mechanism/working principle Identified|Links|
 8.|2*L293D motor driver IC|              |https://www.engineersgarage.com/electronic-components/l293d-motor-driver-ic|
 9.|12V Battery|                |https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html|
 
+_**REFERENCES**_
+
+1.Controller-(https://docs.oracle.com/javase/8/docs/api/java/util/stream/Collectors.html)
+
+2.Rover-https://www.rover.com/
+
+3.End Effector-https://blog.robotiq.com/bid/53266/Robot-End-Effector-Definition-and-Examples
+
+4.Actuators-https://blog.robotiq.com/bid/53266/Robot-End-Effector-Definition-and-Examples
+
+5.Sensors-https://whatis.techtarget.com/definition/senso
+
+6.Arduino Uno R3 board-https://www.trossenrobotics.com/p/arduino-uno.aspx
+
+7.HC05 or HC06 Bluetooth module-www.martyncurrey.com/hc-05-and-hc-06-zs-040-bluetooth-modules-first-look/
+
+8.2*L293D motor driver IC-https://www.engineersgarage.com/electronic-components/l293d-motor-driver-ic
+
+9.12V Battery-https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html
+
 
 
 
