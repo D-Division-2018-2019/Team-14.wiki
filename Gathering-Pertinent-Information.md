@@ -105,7 +105,7 @@ _**Parts of industrial pick and place robot**_
 
 3.**End Effector**-
 
-**It is connected to the  last joint/link of the rover .It is used for gripping and handeling the objects.It interacts with the environment **[[4]](https://whatis.techtarget.com/definition/end-effecto)
+It is connected to the  last joint/link of the rover .It is used for gripping and handeling the objects.It interacts with the environment[[4]](https://whatis.techtarget.com/definition/end-effecto)
 
 4.**Actuators**-
 
