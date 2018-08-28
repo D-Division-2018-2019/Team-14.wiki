@@ -1,4 +1,99 @@
-4)
+
+_**SOME OF THE DIY THAT WE SURFED ON THE WEB-**_ 
+
+1.	https://www.youtube.com/watch?v=-KEO7exvWCw
+2.	https://www.youtube.com/watch?v=5DF0G3qc4DY	
+3.	https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot
+4.	https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot
+5.	http://www.brainkart.com/article/A-Pick-and-Place-Robot_5433/
+6.	https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial
+7.	https://www.elementzonline.com/bluetooth-controlled-pick-place-robot-arduino-and-android-app-based-368
+8.	http://www.electronics-lab.com/arduino-pick-n-place-android-robot/
+9.	https://www.quora.com/What-is-the-Arduino-program-for-a-pick-and-place-robot
+10.	https://www.hackster.io/twob/bluetooth-controlled-pick-and-place-robot-7f7814
+11.	http://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/
+12.	https://thestempedia.com/project/pick-place-robotic-arm/
+13.	http://www.efxkits.com/pick-n-place-robotic-arm-and-movement-controlled-by-android-wirelessly
+14.	https://www.skyfilabs.com/workshops/robotic-arm
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 _**Parts of industrial pick and place robot**_
 
 1.**Controller**-
@@ -10,67 +105,257 @@ _**Parts of industrial pick and place robot**_
 
 3.**End Effector**-
 
-It is connected to the  last joint/link of the rover .It is used for gripping and handeling the objects.It interacts with the environment.[[3]](https://blog.robotiq.com/bid/53266/Robot-End-Effector-Definition-and-Examples)
+**It is connected to the  last joint/link of the rover .It is used for gripping and handeling the objects.It interacts with the environment **
 
 4.**Actuators**-
 
-**It actuates the robot .They the drivers of the robot .It can be any motor like stepper motor,servo motor etc.**[[4]](https://blog.robotiq.com/bid/53266/Robot-End-Effector-Definition-and-Examples)
+**It actuates the robot .They the drivers of the robot .It can be any motor like stepper motor,servo motor etc.**
 
 5._**Sensors**_
-**It senses the internal and external functions of the robot.Sensors involve touch ,IR etc.**[[5]](https://whatis.techtarget.com/definition/senso)
+
+**It senses the internal and external functions of the robot.Sensors involve touch ,IR etc.**
 
 6._**Arduino Uno R3 board**_-
 
 **It is an open source computer hardware and software .The board designs use variety of microprocessor and controllers.The microcontroller are typically programmed using dialect of features from the programming languages C and C++.**
-**It is based on the ATmega328.It has 14 digital input/output,6 analog inputs,a 16MHz crystal oscillator ,a USB connection,a power jack,an ICSP header,and a reset button.It contains everything needed to support the microcontroller.**[[6]](https://www.trossenrobotics.com/p/arduino-uno.aspx)
+**It is based on the ATmega328.It has 14 digital input/output,6 analog inputs,a 16MHz crystal oscillator ,a USB connection,a power jack,an ICSP header,and a reset button.It contains everything needed to support the microcontroller.**
 
-7.**HC05 or HC06 Bluetooth module**-
+7._**Robotic arm kits**_
+
+**Includes 4 geared motors,4 wheels with track be**lts and arm gripper.
+
+8.**HC05 or HC06 Bluetooth module**-
 
 It is used to communicate between two microcontrollers like Arduino or communicate with 
-any device using Bluetooth .It is used to transfer data from your computer or phone or to microcontroller ,vice versa.[[7]](www.martyncurrey.com/hc-05-and-hc-06-zs-040-bluetooth-modules-first-look/)
+any device using Bluetooth .It is used to transfer data from your computer or phone or to microcontroller ,vice versa.
 
-8.**2*L293D motor driver IC**-
+9.**2*L293D motor driver IC**-
 
-It allows the DC motor to choose any direction.L293D is a 16-pin IC which can control a set of two DC motors at the same time.[[8]](https://www.engineersgarage.com/electronic-components/l293d-motor-driver-ic)
+It allows the DC motor to choose any direction.L293D is a 16-pin IC which can control a set of two DC motors at the same time.
 
-9._**12V Battery**_
+10._**12V Battery**_
 
-It is used as power supply .[[9]](https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html)
+It is used as power supply .
 
-Table 1 Information collected by various sources 
+_**Table 1 Information collected by various sources **_
 
 
 SL.no|Components or Parts used|Mechanism/working principle Identified|Links|
 -----|------------------------|--------------------------------------|-----|
 1.|Controller| -              |(https://docs.oracle.com/javase/8/docs/api/java/util/stream/Collectors.html)|             
-2.|Rover|                     |https://www.rover.com/|
-3.|End effector|            |https://blog.robotiq.com/bid/53266/Robot-End-Effector-Definition-and-Examples|
-4.|Actuators|               |https://blog.robotiq.com/bid/53266/Robot-End-Effector-Definition-and-Examples|
-5.|sensors|                 |https://whatis.techtarget.com/definition/senso|
-6.|Arduino Uno R3 board|              |https://www.trossenrobotics.com/p/arduino-uno.aspx|
-7.|HC05 or HC06 Bluetooth module|         |https://www.edaboard.com/showthread.php?329083-Arduino-HC06-vs-HC05|
-8.|2*L293D motor driver IC|              |https://www.engineersgarage.com/electronic-components/l293d-motor-driver-ic|
-9.|12V Battery|                |https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html|
+2.|Rover|https://www.rover.com/|
+3.|End effector|
 
-_**REFERENCES**_
 
-1.Controller-(https://docs.oracle.com/javase/8/docs/api/java/util/stream/Collectors.html)
 
-2.Rover-https://www.rover.com/
 
-3.End Effector-https://blog.robotiq.com/bid/53266/Robot-End-Effector-Definition-and-Examples
 
-4.Actuators-https://blog.robotiq.com/bid/53266/Robot-End-Effector-Definition-and-Examples
 
-5.Sensors-https://whatis.techtarget.com/definition/senso
 
-6.Arduino Uno R3 board-https://www.trossenrobotics.com/p/arduino-uno.aspx
 
-7.HC05 or HC06 Bluetooth module-https://www.edaboard.com/showthread.php?329083-Arduino-HC06-vs-HC05
 
-8.2*L293D motor driver IC-https://www.engineersgarage.com/electronic-components/l293d-motor-driver-ic
 
-9.12V Battery-https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_**# DIRECT SOLUTION –**_
+
+
+We can build a robot which can be remotely controlled on a chassis.
+![Pick and Place Robot,FIG 1.1]![]( https://hackster.imgix.net/uploads/attachments/385163/_6nloPN8LYo.2Q%3D%3D?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+_**Some components which are used in this project are as follows –**_
+
+1.	Arduino UNO and Genuino UNO  x 1
+
+2.	Robotic arm with gripper and base x 1
+
+3.	Bluetooth Module HC-05 x 1
+
+4.	Chassis Kit x 1
+
+5.	Some rechargeable batteries x 1
+
+6.	7.4v battery x 1
+
+7.	Mini Breadboard x 1
+
+8.	Jumper wire (generic) x 1
+
+
+
+_Required Software Apps –_
+
+1.	Arduino IDE
+
+2.	MIT App Inventor
+
+
+_**Required handtools –**_
+
+1.	Soldering iron (generic)
+
+_**TO BEGIN WITH…**_
+
+We should first of all understand how the robot is going to take commands from the user. In this project we will be using a Bluetooth module which will be connected to the mobile android app, which we are going to build later on. So now, we must understand that we will be sending the commands through Bluetooth.
+
+![THE ROBOT, FIG 1.2] ![](https://hackster.imgix.net/uploads/attachments/385171/robot_AQiWqKs7wA.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+_**Hardware –**_
+
+This project will require some simple and easy assembly. At the end the assembly shloud look similar to this.
+
+![SIMPLE ASSEMBLY,FIG 1.3] ![](https://hackster.imgix.net/uploads/attachments/385172/img_8669_lEpG1A6y1E.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+The MOTOR SHIELD will let us to communicate with our motors that will be installed. If we do the mistake of connecting the motors directly to the Arduino Board, it will catch fire. Because every motor will require minimum of 80MA current. But the Arduino can provide up to 40MA which is a lot for the motor to handle.
+
+![MOTOR SHIELD,FIG 1.4]![]( https://hackster.imgix.net/uploads/attachments/385184/img_8686_NZxBjO5byc.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+The MOTOR SHIELD will help us control 4 motors in the setup, at a speed of 8-bits selection.
+
+We have to solder some of the pin header on the board.
+
+![PIN HEADER,FIG 1.5]![]( https://hackster.imgix.net/uploads/attachments/385185/img_8689_9IMPUa2HTy.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+Now, wee need to attach the MOTOR SHILED to the Arduino something just like this.
+
+![SOLDERD PIN HEADERS ON THE SHIELD PINS,FIG 1.6]  ![](https://hackster.imgix.net/uploads/attachments/385185/img_8689_9IMPUa2HTy.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+
+And now we need to stick the MOTOR SHIELD to the Arduino board like this.
+
+![MOTOR SHIELD ON ARDUINO BOARD,FIG 1.7]![]( https://hackster.imgix.net/uploads/attachments/385188/img_8740_69h28Zy3Jf.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+_**THE BLUETOOTH MODULE –**_
+
+The Bluetooth Module acts as a bridge between the user and the robot to transmit orders and do the task.
+
+![BLUETOOTH MODULE,FIG 1.8]![]( https://hackster.imgix.net/uploads/attachments/385191/img_8737_8Vlq20aAIe.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+It has a total of 6 pins but, we will be using only 4 pins (RX-TX-GND-+5)
+
+![PINS, FIG 1.9] ![](https://hackster.imgix.net/uploads/attachments/385193/img_8739_nPtx98rs32.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+_**NOW WHAT WE DO IS  **_-
+
+1.	We will connect +5 pin of the BT Module to the 5v on the Arduino Board.
+
+2.	GND pin of the BT Module to the GND of the Arduino Board.
+
+3.	RX pin of the BT Module to the TX of Arduino Board.
+
+4.	TX pin of the BT Module to the RX of the Arduino Board.
+
+
+
+![BLUETOOTH CONNECTIONS ON ARDUINO, FIG 1.10] ![](https://hackster.imgix.net/uploads/attachments/385194/img_8747_ANTlhC0qbX.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+_SENDING AND RECEIVING –_
+
+The servo motors consists of 3 wires, Red(+), Brown(-), Yellow(SIGNAL)
+
+![WIRES OF SERVO MOTORS, FIG 1.11]![]( https://hackster.imgix.net/uploads/attachments/385204/img_8673_tMcBQ6nVSe.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+1.	The red wire is connected to the positive side of the external battery.
+
+2.	The brown is connected to the negative end of the external battery.
+
+3.	The yellow is connected to and of the pins on the Arduino Board.
+
+
+
+![WIRE CONNECTION, FIG 1.12]![]( https://hackster.imgix.net/uploads/attachments/385211/img_8702_Xalzz0F4Hs.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+_THE DC MOTORS –_
+
+The DC Motor does not have any sort of polarity (+/-) , If we reverse our connections then the motor movement direction will be changed.
+
+![DC MOTOR, FIG 1.13]![]( https://hackster.imgix.net/uploads/attachments/385213/img_8724_3I5XuP3Ico.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+__**After we add the DC Motors we should connect the MOTOR SHIELD to it.**__
+
+![CONNECTING MOTOR SHILED, 1.14]![]( https://hackster.imgix.net/uploads/attachments/385212/img_8734_riY5UMkFRG.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+_**CODE FOR PICK AND PLACE ROBOT (ARDUINO)**_
+
+#include<AFMotor.h>
+#include<Servo.h>
+AF_DCMotor motor(1);
+AF_DCMotor motor(2);
+Servo elbowServo;
+Servo gripperServo;
+Int command;
+Void setup()
+{
+gripperServo.attach(9);
+elbowServo.attach(10);
+Serial.begin(9600);
+motorR.setspeed(255);
+motorL.setspeed(255);
+}
+Void loop()
+{
+Command=Serial.read();
+                                                                 //ARM CODE//
+
+If(command>=1 && command<=180)
+{
+elbowServo.write(command);
+}
+Else if(command==200)
+{
+motorR.run(FORWARD);
+motorL.run(FORWARD);
+}
+else if(command==201)
+{
+motorR.run(FORWARD);
+motorL.run(BACKWARD);
+}
+Else if(command==202)
+{
+motorR.run(RELEASE);
+motorL.run(RELEASE);
+}
+Else if(command==203)
+{
+motor.run(BACKWARD);
+motorL.run(FORWARD);
+}
+Else if(command==204)
+{
+motorR.run(BACKWARD);
+motorL.run(BACKWARD);
+}
+Else if(command==0)
+{
+motorR.run(RELEASE);
+motorL.run(RELEASE);
+}
+}
+
+
+
+
+
+
 
 
 
