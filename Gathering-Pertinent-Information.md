@@ -105,37 +105,34 @@ _**Parts of industrial pick and place robot**_
 
 3.**End Effector**-
 
-**It is connected to the  last joint/link of the rover .It is used for gripping and handeling the objects.It interacts with the environment **
+**It is connected to the  last joint/link of the rover .It is used for gripping and handeling the objects.It interacts with the environment **[[4]](https://whatis.techtarget.com/definition/end-effecto)
 
 4.**Actuators**-
 
-**It actuates the robot .They the drivers of the robot .It can be any motor like stepper motor,servo motor etc.**
+**It actuates the robot .They the drivers of the robot .It can be any motor like stepper motor,servo motor etc.**[[4]](https://www.thomasnet.com/articles/pumps-valves-accessories/types-of-actuators)
 
 5._**Sensors**_
 
-**It senses the internal and external functions of the robot.Sensors involve touch ,IR etc.**
+**It senses the internal and external functions of the robot.Sensors involve touch ,IR etc.**[[5]](https://www.engineersgarage.com/articles/sensors)
 
 6._**Arduino Uno R3 board**_-
 
 **It is an open source computer hardware and software .The board designs use variety of microprocessor and controllers.The microcontroller are typically programmed using dialect of features from the programming languages C and C++.**
-**It is based on the ATmega328.It has 14 digital input/output,6 analog inputs,a 16MHz crystal oscillator ,a USB connection,a power jack,an ICSP header,and a reset button.It contains everything needed to support the microcontroller.**
+**It is based on the ATmega328.It has 14 digital input/output,6 analog inputs,a 16MHz crystal oscillator ,a USB connection,a power jack,an ICSP header,and a reset button.It contains everything needed to support the microcontroller.**[[6]](https://www.trossenrobotics.com/p/arduino-uno.aspx)
 
-7._**Robotic arm kits**_
 
-**Includes 4 geared motors,4 wheels with track be**lts and arm gripper.
-
-8.**HC05 or HC06 Bluetooth module**-
+7.**HC05 or HC06 Bluetooth module**-
 
 It is used to communicate between two microcontrollers like Arduino or communicate with 
-any device using Bluetooth .It is used to transfer data from your computer or phone or to microcontroller ,vice versa.
+any device using Bluetooth .It is used to transfer data from your computer or phone or to microcontroller ,vice versa.[[7]](https://arduino-info.wikispaces.com/BlueTooth-HC05-HC06-Modules-How-T)
 
-9.**2*L293D motor driver IC**-
+8.**2*L293D motor driver IC**-
 
-It allows the DC motor to choose any direction.L293D is a 16-pin IC which can control a set of two DC motors at the same time.
+It allows the DC motor to choose any direction.L293D is a 16-pin IC which can control a set of two DC motors at the same time.[[8]](https://robokits.co.in/components/l293d-motor-driver-ic)
 
-10._**12V Battery**_
+9._**12V Battery**_
 
-It is used as power supply .
+It is used as power supply .[[9[](https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html)
 
 _**Table 1 Information collected by various sources **_
 
@@ -143,8 +140,14 @@ _**Table 1 Information collected by various sources **_
 SL.no|Components or Parts used|Mechanism/working principle Identified|Links|
 -----|------------------------|--------------------------------------|-----|
 1.|Controller| -              |(https://docs.oracle.com/javase/8/docs/api/java/util/stream/Collectors.html)|             
-2.|Rover|https://www.rover.com/|
-3.|End effector|
+2.|Rover|                     |https://www.rover.com/|
+3.|End effector|               |https://whatis.techtarget.com/definition/end-effecto|
+4.|Actuators|                  |https://www.thomasnet.com/articles/pumps-valves-accessories/types-of-actuators|
+5.|Sensors|                    |https://www.engineersgarage.com/articles/sensors|
+6.|Arduino Uno R3 board|       |https://www.trossenrobotics.com/p/arduino-uno.aspx|
+7.|HC05 or HC06 Bluetooth module|          |https://arduino-info.wikispaces.com/BlueTooth-HC05-HC06-Modules-How-T|
+8.|2*L293D motor driver IC|          |https://robokits.co.in/components/l293d-motor-driver-ic|
+9.|12V Battery|                |https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html|
 
 
 
@@ -409,16 +412,17 @@ motorL.run(RELEASE);
 _**ESTIMATED COST-**_
 
 
-S.NO|       COMPONENT       |       MRP      |    ONLINE PRICE      |
-1.      |DC MOTORS x 4         |680              | 600                   |
-2.       |Arduino UNO x 1      |550               | 492                  |
-3.       |BT Module x 1           | 541              | 371                  |
-4.       |Motor Drive IC x 1    | 450              | 180                  |
-5.       | Battery x 1                |499               | 230                  |
-6.       | Jumper Wires           |800               | 500                 |
-7.      |Mini Breadboard      |400                | 350                 |
-8.      |Chassis                       | 300              | n/a                  |
-           |Total                           |4220             |3123               |
+S.NO|COMPONENT|MRP|ONLINE PRICE|
+----|---------|---|------------|
+1.  |DC MOTORS x 4|680|600|
+2.  |Arduino UNO x 1|550|492|
+3.  |BT Module x 1 |541|371|
+4.  |Motor Drive IC x 1|450|180|
+5.  |Battery x1|499|230|
+6.  |Jumper Wires|800|500|
+7.  |Mini Breadboard|400|350|
+8.  |Chassis|300| n/a|
+           |Total|4220|3123|
 
 
 
@@ -461,6 +465,37 @@ REFERENCES-
 	http://www.efxkits.com/pick-n-place-robotic-arm-and-movement-controlled-by-android-wirelessly
 
 	https://www.skyfilabs.com/workshops/robotic-arm
+      
+
+COllectors-(https://docs.oracle.com/javase/8/docs/api/java/util/stream/Collectors.html)|
+
+Rover -https://www.rover.com/
+
+End effector-https://whatis.techtarget.com/definition/end-effector
+
+Actuator- https://www.thomasnet.com/articles/pumps-valves-accessories/types-of-actuators
+
+Sensors- https://www.engineersgarage.com/articles/sensors
+
+Arduino Uno R3 board-https://www.trossenrobotics.com/p/arduino-uno.aspx
+
+HC05 or HC06 Bluetooth module-https://arduino-info.wikispaces.com/BlueTooth-HC05-HC06-Modules-How-T
+
+2*L293D motor driver IC-https://robokits.co.in/components/l293d-motor-driver-ic
+
+12V Battery-https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
