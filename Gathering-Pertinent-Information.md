@@ -291,7 +291,7 @@ The DC Motor does not have any sort of polarity (+/-) , If we reverse our connec
 
 __**After we add the DC Motors we should connect the MOTOR SHIELD to it.**__
 
-![CONNECTING MOTOR SHILED, 1.14]![]( https://hackster.imgix.net/uploads/attachments/385212/img_8734_riY5UMkFRG.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+![CONNECTING MOTOR SHILED, 1.14]![]( https://hackster.imgix.net/uploads/attachments/385212/img_8734_riY5UMkFRG.JPG?auto=compress%2Cformat&w=680&h=510&fit=max) [[20]](https://www.hackster.io/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06)
 
 _**CODE FOR PICK AND PLACE ROBOT (ARDUINO)**_
 
@@ -419,6 +419,48 @@ S.NO|       COMPONENT       |       MRP      |    ONLINE PRICE      |
 7.      |Mini Breadboard      |400                | 350                 |
 8.      |Chassis                       | 300              | n/a                  |
            |Total                           |4220             |3123               |
+
+
+
+
+
+
+
+
+
+
+REFERENCES-
+
+
+20. https://www.hackster.io/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06 (DIRECT SOLUTION)
+
+        https://www.youtube.com/watch?v=-KEO7exvWCw
+
+	https://www.youtube.com/watch?v=5DF0G3qc4DY	
+
+	https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot
+
+	https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot
+
+	http://www.brainkart.com/article/A-Pick-and-Place-Robot_5433/
+
+	https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial
+
+	https://www.elementzonline.com/bluetooth-controlled-pick-place-robot-arduino-and-android-app-based-368
+
+	http://www.electronics-lab.com/arduino-pick-n-place-android-robot/
+
+	https://www.quora.com/What-is-the-Arduino-program-for-a-pick-and-place-robot
+
+	https://www.hackster.io/twob/bluetooth-controlled-pick-and-place-robot-7f7814
+
+	http://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/
+
+	https://thestempedia.com/project/pick-place-robotic-arm/
+
+	http://www.efxkits.com/pick-n-place-robotic-arm-and-movement-controlled-by-android-wirelessly
+
+	https://www.skyfilabs.com/workshops/robotic-arm
 
 
 
