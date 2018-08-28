@@ -105,7 +105,7 @@ _**Parts of industrial pick and place robot**_
 
 3.**End Effector**-
 
-It is connected to the  last joint/link of the rover .It is used for gripping and handeling the objects.It interacts with the environment[[4]](https://whatis.techtarget.com/definition/end-effecto)
+It is connected to the  last joint/link of the rover .It is used for gripping and handeling the objects.It interacts with the environment[[3]](https://whatis.techtarget.com/definition/end-effecto)
 
 4.**Actuators**-
 
@@ -132,7 +132,8 @@ It allows the DC motor to choose any direction.L293D is a 16-pin IC which can co
 
 9._**12V Battery**_
 
-It is used as power supply .[[9[](https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html)
+It is used as power supply .[[9]](https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html))
+
 
 _**Table 1 Information collected by various sources **_
 
