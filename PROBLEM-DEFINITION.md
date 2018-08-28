@@ -16,7 +16,18 @@ Sl.no|Questions such as|This question helps the designer to|
 6.|Do you prefer static or moving robot?|                   |
 7.|What is the estimated cost?|Identify constraints         |
 8.|What are the special features?|                          |
-9.|What special features are needed?|Estimated functions    |   
+9.|What special features are needed?|Estimated functions    | 
+
+Obtain the information through basic survey and customer interaction and arrive at requirements 
+
+SL.no|Observation and from lit.survey|Requirements|
+-----|-------------------------------|------------|
+1.|                          |            |
+2.|                             |            |
+3.|                             |            |
+4.|                             |            |
+5.|                             |            |
+  
 
 
 **1.1  Identify client's objectives**
