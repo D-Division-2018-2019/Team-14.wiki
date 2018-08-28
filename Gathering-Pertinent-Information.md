@@ -406,6 +406,27 @@ motorL.run(RELEASE);
 
 
 
+_**ESTIMATED COST-**_
+
+
+S.NO|       COMPONENT       |       MRP      |    ONLINE PRICE      |
+1.      |DC MOTORS x 4         |680              | 600                   |
+2.       |Arduino UNO x 1      |550               | 492                  |
+3.       |BT Module x 1           | 541              | 371                  |
+4.       |Motor Drive IC x 1    | 450              | 180                  |
+5.       | Battery x 1                |499               | 230                  |
+6.       | Jumper Wires           |800               | 500                 |
+7.      |Mini Breadboard      |400                | 350                 |
+8.      |Chassis                       | 300              | n/a                  |
+           |Total                           |4220             |3123               |
+
+
+
+
+
+
+
+
 
 
 
