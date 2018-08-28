@@ -66,9 +66,8 @@ At the receiving end 4 motors are interfaced to the microcontroller where two of
 _**SOME EXISTING SOLUTIONS(3)**_
 
 
-The robot that we build will have a robotic arm integrated with it and actuation of the robotic arm is done with help of the DC Motors and it receives commands from the user through RF Remote. An RF module will be integrated on the robot and will receive commands through MC 8051 microcontroller. You will program the microcontroller in such a way that on receiving commands from the user, the robot can move in all the directions and also can stop for pick and place accordingly.
-In total there will be 4 motors and the user can control all the motors by sending out commands through RF Remote.
-
+The robot that we build will have a robotic arm integrated with it and actuation of the robotic arm is done with help of the DC Motors and it receives commands from the user through RF Remote. An RF module will be integrated on the robot and will receive commands through MC 8051 microcontroller. You will program the microcontroller in such a way that on receiving commands from the user, the robot can move in all the directions and also can stop for pick and place accordingly.In total there will be 4 motors and the user can control all the motors by sending out commands through RF Remote.
+![dc motor]
 
 _**Project Description:-**_
 
