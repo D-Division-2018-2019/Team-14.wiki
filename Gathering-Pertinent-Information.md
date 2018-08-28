@@ -136,7 +136,8 @@ SL.NO|Components or Parts Used|Mechanism/Working |Links|
 2|Gripper arm              | USED TO HOLD OBJECTS|https://www.elprocus.com/pick-n-place-robot/| 
 3|  LIFTER ASSEMBLY                          | USED TO LIFT THE OBJECTS                 | https://www.bastiansolutions.com/solutions/technology/industrial-robotics/industrial-robotic-solutions/pick-and-place    |
 4|  TRACK WHEEL                          |   HELPS IN THE MOVEMENT OF ROBOT FROM ONE PLACE TO ANOTHER               | .http://www.edgefxkits.com/pick-n-place-robotic-arm-and-movement-controlled-by-android-wirelessly    |
-5| WORM DRIVE                            | IT IS IN GEARARRANGEMENT|6|      CHASSIS                                  | FRAMEWORK AND SUPPORT FOR ROBOT                 |  |
+5| WORM DRIVE                            | IT IS IN GEARARRANGEMENT|
+6|      CHASSIS                                  | FRAMEWORK AND SUPPORT FOR ROBOT                 |  |
 7|  POWER SUPPLY                           | FRAMEWORK AND SUPPORT FOR ROBOT                 |                       |
 
 _**REFERENCES**_
