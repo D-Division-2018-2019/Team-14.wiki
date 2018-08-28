@@ -10,7 +10,7 @@ Sl.no|Questions such as|This question helps the designer to|
 -----|-----------------|-----------------------------------|
 1.|what should be the dimensions of the robot?|            |
 2.|what should be its maximum weight?|                     |
-3.|should it be wireless or basic?| Establish client's objectives|                      |
+3.|Should it be wireless or basic?| Establish client's objectives|                      |
 4.|what should be the dimensions/size of the boxes that the robot must lift?|                      |
 5.|what kind of materials must be used?|                    |
 6.|Do you prefer static or moving robot?|                   |
@@ -60,4 +60,9 @@ Design a pick and place robot who cost is not more than 4000.
 _**Problem definition version 1.3**_
 
 Design a pick and place robot which must have certain special features,should have safety features 
+
+
+**REVISED DEFENITION**
+
+_Design a pick and place robot having specific dimensions ,which is wireless,whos cost is not more than 4000,must have safety feartures,certain specail features_
 
