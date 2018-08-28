@@ -48,7 +48,7 @@ SL.no|Components or Parts used|Mechanism/working principle Identified|Links|
 4.|Actuators|               |https://blog.robotiq.com/bid/53266/Robot-End-Effector-Definition-and-Examples|
 5.|sensors|                 |https://whatis.techtarget.com/definition/senso|
 6.|Arduino Uno R3 board|              |https://www.trossenrobotics.com/p/arduino-uno.aspx|
-7.|HC05 or HC06 Bluetooth module|         |www.martyncurrey.com/hc-05-and-hc-06-zs-040-bluetooth-modules-first-look/|
+7.|HC05 or HC06 Bluetooth module|         |https://www.edaboard.com/showthread.php?329083-Arduino-HC06-vs-HC05|
 8.|2*L293D motor driver IC|              |https://www.engineersgarage.com/electronic-components/l293d-motor-driver-ic|
 9.|12V Battery|                |https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html|
 
@@ -66,7 +66,7 @@ _**REFERENCES**_
 
 6.Arduino Uno R3 board-https://www.trossenrobotics.com/p/arduino-uno.aspx
 
-7.HC05 or HC06 Bluetooth module-www.martyncurrey.com/hc-05-and-hc-06-zs-040-bluetooth-modules-first-look/
+7.HC05 or HC06 Bluetooth module-https://www.edaboard.com/showthread.php?329083-Arduino-HC06-vs-HC05
 
 8.2*L293D motor driver IC-https://www.engineersgarage.com/electronic-components/l293d-motor-driver-ic
 
