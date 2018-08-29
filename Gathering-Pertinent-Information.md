@@ -189,35 +189,35 @@ Here they used mobile app to give command to robot to move in all direction and 
 
 _**SOME OF THE DIY THAT WE SURFED ON THE WEB-**_ 
 
-	[[1]](https://www.youtube.com/watch?v=-KEO7exvWCw)
+	(https://www.youtube.com/watch?v=-KEO7exvWCw)
 
 
-	[[2]](https://www.youtube.com/watch?v=5DF0G3qc4DY)
+	(https://www.youtube.com/watch?v=5DF0G3qc4DY)
 
 
-	[[3]](https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot)
+	(https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot)
 
 
-	[[4]](https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot)
+	(https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot)
 
 
-	[[5]](https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial) 
+	(https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial) 
  
-	[[6]](https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial)
+	(https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial)
 
-	[[7]](http://www.electronics-lab.com/arduino-pick-n-place-android-robot/)
+        (http://www.electronics-lab.com/arduino-pick-n-place-android-robot/)
 
-	[[8]](https://www.quora.com/What-is-the-Arduino-program-for-a-pick-and-place-robot)
+	(https://www.quora.com/What-is-the-Arduino-program-for-a-pick-and-place-robot)
 
-	[[9]](https://www.hackster.io/twob/bluetooth-controlled-pick-and-place-robot-7f7814)
+	(https://www.hackster.io/twob/bluetooth-controlled-pick-and-place-robot-7f7814)
 
-	[[10]](http://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/)
+	(http://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/)
 
-	[[11]](https://thestempedia.com/project/pick-place-robotic-arm/)
+	(https://thestempedia.com/project/pick-place-robotic-arm/)
 
-	[[12]](http://www.efxkits.com/pick-n-place-robotic-arm-and-movement-controlled-by-android-wirelessly)
+	(http://www.efxkits.com/pick-n-place-robotic-arm-and-movement-controlled-by-android-wirelessly)
 
-	[[13]](https://www.skyfilabs.com/workshops/robotic-arm)
+	(https://www.skyfilabs.com/workshops/robotic-arm)
 
 
 
