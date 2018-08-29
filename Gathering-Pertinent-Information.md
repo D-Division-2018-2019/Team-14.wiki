@@ -179,6 +179,7 @@ _**# DIRECT SOLUTION –**_
 
 
 We can build a robot which can be remotely controlled on a chassis.
+
 ![Pick and Place Robot,FIG 1.1]![]( https://hackster.imgix.net/uploads/attachments/385163/_6nloPN8LYo.2Q%3D%3D?auto=compress%2Cformat&w=900&h=675&fit=min)
 
 _**Some components which are used in this project are as follows –**_
@@ -228,6 +229,7 @@ This project will require some simple and easy assembly. At the end the assembly
 The MOTOR SHIELD will let us to communicate with our motors that will be installed. If we do the mistake of connecting the motors directly to the Arduino Board, it will catch fire. Because every motor will require minimum of 80MA current. But the Arduino can provide up to 40MA which is a lot for the motor to handle.
 
 ![MOTOR SHIELD,FIG 1.4]![]( https://hackster.imgix.net/uploads/attachments/385184/img_8686_NZxBjO5byc.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
 The MOTOR SHIELD will help us control 4 motors in the setup, at a speed of 8-bits selection.
 
 We have to solder some of the pin header on the board.
@@ -482,9 +484,43 @@ Arduino Uno R3 board-https://www.trossenrobotics.com/p/arduino-uno.aspx
 
 HC05 or HC06 Bluetooth module-https://arduino-info.wikispaces.com/BlueTooth-HC05-HC06-Modules-How-T
 
-2*L293D motor driver IC-https://robokits.co.in/components/l293d-motor-driver-ic
+2*L293D motor driver IC-https://robokits.co.in/components/l293d-motor-driver-ic 
+
 
 12V Battery-https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html
+
+Pick and Place Robot,FIG 1.1-( https://hackster.imgix.net/uploads/attachments/385163/_6nloPN8LYo.2Q%3D%3D?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+THE ROBOT, FIG 1.2-(https://hackster.imgix.net/uploads/attachments/385171/robot_AQiWqKs7wA.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+SIMPLE ASSEMBLY,FIG 1.3-(https://hackster.imgix.net/uploads/attachments/385172/img_8669_lEpG1A6y1E.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+PIN HEADER,FIG 1.5-( https://hackster.imgix.net/uploads/attachments/385185/img_8689_9IMPUa2HTy.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+MOTOR SHIELD,FIG 1.4-( https://hackster.imgix.net/uploads/attachments/385184/img_8686_NZxBjO5byc.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+SOLDERD PIN HEADERS, FIG 1.6-(https://hackster.imgix.net/uploads/attachments/385185/img_8689_9IMPUa2HTy.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+MOTOR SHIELD ON ARDUINO BOARD,FIG 1.7-( https://hackster.imgix.net/uploads/attachments/385188/img_8740_69h28Zy3Jf.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+BLUETOOTH MODULE,FIG 1.8-( https://hackster.imgix.net/uploads/attachments/385191/img_8737_8Vlq20aAIe.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+PINS, FIG 1.9-(https://hackster.imgix.net/uploads/attachments/385193/img_8739_nPtx98rs32.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+BLUETOOTH CONNECTIONS ON ARDUINO, FIG 1.10-(https://hackster.imgix.net/uploads/attachments/385194/img_8747_ANTlhC0qbX.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+WIRES OF SERVO MOTORS, FIG 1.11-( https://hackster.imgix.net/uploads/attachments/385204/img_8673_tMcBQ6nVSe.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+WIRE CONNECTION, FIG 1.12-( https://hackster.imgix.net/uploads/attachments/385211/img_8702_Xalzz0F4Hs.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+DC MOTOR, FIG 1.13-( https://hackster.imgix.net/uploads/attachments/385213/img_8724_3I5XuP3Ico.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+CONNECTING MOTOR SHILED, 1.14-( https://hackster.imgix.net/uploads/attachments/385212/img_8734_riY5UMkFRG.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+
+
+
 
 
 
