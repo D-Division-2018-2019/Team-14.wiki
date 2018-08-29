@@ -189,31 +189,35 @@ Here they used mobile app to give command to robot to move in all direction and 
 
 _**SOME OF THE DIY THAT WE SURFED ON THE WEB-**_ 
 
-1.	https://www.youtube.com/watch?v=-KEO7exvWCw
+	[[1]](https://www.youtube.com/watch?v=-KEO7exvWCw)
 
 
-
-2.	https://www.youtube.com/watch?v=5DF0G3qc4DY
-
-
-	
-3.	https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot
+	[[2]](https://www.youtube.com/watch?v=5DF0G3qc4DY)
 
 
+	[[3]](https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot)
 
 
-5.	http://www.brainkart.com/article/A-Pick-and-Place-Robot_5433/
+	[[4]](https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot)
 
 
-6.	https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial
-7.	https://www.elementzonline.com/bluetooth-controlled-pick-place-robot-arduino-and-android-app-based-368
-8.	http://www.electronics-lab.com/arduino-pick-n-place-android-robot/
-9.	https://www.quora.com/What-is-the-Arduino-program-for-a-pick-and-place-robot
-10.	https://www.hackster.io/twob/bluetooth-controlled-pick-and-place-robot-7f7814
-11.	http://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/
-12.	https://thestempedia.com/project/pick-place-robotic-arm/
-13.	http://www.efxkits.com/pick-n-place-robotic-arm-and-movement-controlled-by-android-wirelessly
-14.	https://www.skyfilabs.com/workshops/robotic-arm
+	[[5]](https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial) 
+ 
+	[[6]](https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial)
+
+	[[7]](http://www.electronics-lab.com/arduino-pick-n-place-android-robot/)
+
+	[[8]](https://www.quora.com/What-is-the-Arduino-program-for-a-pick-and-place-robot)
+
+	[[9]](https://www.hackster.io/twob/bluetooth-controlled-pick-and-place-robot-7f7814)
+
+	[[10]](http://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/)
+
+	[[11]](https://thestempedia.com/project/pick-place-robotic-arm/)
+
+	[[12]](http://www.efxkits.com/pick-n-place-robotic-arm-and-movement-controlled-by-android-wirelessly)
+
+	[[13]](https://www.skyfilabs.com/workshops/robotic-arm)
 
 
 
@@ -296,42 +300,43 @@ _**SOME OF THE DIY THAT WE SURFED ON THE WEB-**_
 _**Parts of industrial pick and place robot**_
 
 1.**Controller**-
-**It is called as the ‘Brain’ of the industrial robot , as it works as a computer it integrates all parts of the body.It allows the parts of the robot to work together .The arm runs a set of programs which together is called as program.Many of today’s industrial robotic arm  are built using windows operating system.**[[1]](https://docs.oracle.com/javase/8/docs/api/java/util/stream/Collectors.html)
+**It is called as the ‘Brain’ of the industrial robot , as it works as a computer it integrates all parts of the body.It allows the parts of the robot to work together .The arm runs a set of programs which together is called as program.Many of today’s industrial robotic arm  are built using windows operating system.**[[14]](https://docs.oracle.com/javase/8/docs/api/java/util/stream/Collectors.html)
 
-2.**A Rover**-
+2.**A wheel**-
 
-**It is known as manipulator .It is the main body consisting of cylindrical,spherical ,joints and links.**[[2]](https://www.rover.com/)
+**It is known as manipulator .It is the main body consisting of cylindrical,spherical ,joints.[[15]](https://www.tirerack.com/content/tirerack/desktop/en/packages.html)
 
 3.**End Effector**-
 
-It is connected to the  last joint/link of the rover .It is used for gripping and handeling the objects.It interacts with the environment[[3]](https://whatis.techtarget.com/definition/end-effecto)
+It is connected to the  last joint/link of the rover .It is used for gripping and handeling the objects.It interacts with the environment
+[[16]](https://whatis.techtarget.com/definition/end-effector)
 
 4.**Actuators**-
 
-**It actuates the robot .They the drivers of the robot .It can be any motor like stepper motor,servo motor etc.**[[4]](https://www.thomasnet.com/articles/pumps-valves-accessories/types-of-actuators)
+**It actuates the robot .They the drivers of the robot .It can be any motor like stepper motor,servo motor etc.**[[17]](https://www.thomasnet.com/articles/pumps-valves-accessories/types-of-actuators)
 
 5._**Sensors**_
 
-**It senses the internal and external functions of the robot.Sensors involve touch ,IR etc.**[[5]](https://www.engineersgarage.com/articles/sensors)
+**It senses the internal and external functions of the robot.Sensors involve touch ,IR etc.**[[18]](https://www.engineersgarage.com/articles/sensors)
 
 6._**Arduino Uno R3 board**_-
 
 **It is an open source computer hardware and software .The board designs use variety of microprocessor and controllers.The microcontroller are typically programmed using dialect of features from the programming languages C and C++.**
-**It is based on the ATmega328.It has 14 digital input/output,6 analog inputs,a 16MHz crystal oscillator ,a USB connection,a power jack,an ICSP header,and a reset button.It contains everything needed to support the microcontroller.**[[6]](https://www.trossenrobotics.com/p/arduino-uno.aspx)
+**It is based on the ATmega328.It has 14 digital input/output,6 analog inputs,a 16MHz crystal oscillator ,a USB connection,a power jack,an ICSP header,and a reset button.It contains everything needed to support the microcontroller.**[[19]](https://www.trossenrobotics.com/p/arduino-uno.aspx)
 
 
 7.**HC05 or HC06 Bluetooth module**-
 
 It is used to communicate between two microcontrollers like Arduino or communicate with 
-any device using Bluetooth .It is used to transfer data from your computer or phone or to microcontroller ,vice versa.[[7]](https://arduino-info.wikispaces.com/BlueTooth-HC05-HC06-Modules-How-T)
+any device using Bluetooth .It is used to transfer data from your computer or phone or to microcontroller ,vice versa.[[20]](https://arduino-info.wikispaces.com/BlueTooth-HC05-HC06-Modules-How-T)
 
 8.**2*L293D motor driver IC**-
 
-It allows the DC motor to choose any direction.L293D is a 16-pin IC which can control a set of two DC motors at the same time.[[8]](https://robokits.co.in/components/l293d-motor-driver-ic)
+It allows the DC motor to choose any direction.L293D is a 16-pin IC which can control a set of two DC motors at the same time.[[21]](https://robokits.co.in/components/l293d-motor-driver-ic)
 
 9._**12V Battery**_
 
-It is used as power supply .[[9]](https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html))
+It is used as power supply .[[22]](https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html))
 
 
 _**Table 1 Information collected by various sources **_
@@ -340,7 +345,7 @@ _**Table 1 Information collected by various sources **_
 SL.no|Components or Parts used|Mechanism/working principle Identified|Links|
 -----|------------------------|--------------------------------------|-----|
 1.|Controller| -              |(https://docs.oracle.com/javase/8/docs/api/java/util/stream/Collectors.html)|             
-2.|Rover|                     |https://www.rover.com/|
+2.|Wheel|                     |https://www.tirerack.com/content/tirerack/desktop/en/packages.html|
 3.|End effector|               |https://whatis.techtarget.com/definition/end-effecto|
 4.|Actuators|                  |https://www.thomasnet.com/articles/pumps-valves-accessories/types-of-actuators|
 5.|Sensors|                    |https://www.engineersgarage.com/articles/sensors|
@@ -496,7 +501,7 @@ The DC Motor does not have any sort of polarity (+/-) , If we reverse our connec
 
 __**After we add the DC Motors we should connect the MOTOR SHIELD to it.**__
 
-![CONNECTING MOTOR SHILED, 1.14]![]( https://hackster.imgix.net/uploads/attachments/385212/img_8734_riY5UMkFRG.JPG?auto=compress%2Cformat&w=680&h=510&fit=max) [[20]](https://www.hackster.io/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06)
+![CONNECTING MOTOR SHILED, 1.14]![]( https://hackster.imgix.net/uploads/attachments/385212/img_8734_riY5UMkFRG.JPG?auto=compress%2Cformat&w=680&h=510&fit=max) [[23]](https://www.hackster.io/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06)
 
 _**CODE FOR PICK AND PLACE ROBOT (ARDUINO)**_
 
@@ -637,31 +642,42 @@ S.NO|COMPONENT|MRP|ONLINE PRICE|
 
 REFERENCES-
 
-[[20]]
 
   (DIRECT SOLUTION)
 
-https://www.hackster.io/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06
+[[23]](https://www.hackster.io/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06)
+
+
 
 
 DIY Reference-
 
 
-1.	https://www.youtube.com/watch?v=5DF0G3qc4DY
+	[[1]](https://www.youtube.com/watch?v=5DF0G3qc4DY)
 
-2.	https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot
-3.	https://www.youtube.com/watch?v=-KEO7exvWCw
+	[[2]](https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot)
 
-4.	http://www.brainkart.com/article/A-Pick-and-Place-Robot_5433/
-5.	https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial
-6.	https://www.elementzonline.com/bluetooth-controlled-pick-place-robot-arduino-and-android-app-based-368
-7.	http://www.electronics-lab.com/arduino-pick-n-place-android-robot/
-8.	https://www.quora.com/What-is-the-Arduino-program-for-a-pick-and-place-robot
-9.	https://www.hackster.io/twob/bluetooth-controlled-pick-and-place-robot-7f7814
-10.	http://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/
-11.	https://thestempedia.com/project/pick-place-robotic-arm/
-12.	http://www.efxkits.com/pick-n-place-robotic-arm-and-movement-controlled-by-android-wirelessly
-13.	https://www.skyfilabs.com/workshops/robotic-arm
+	[[3]](https://www.youtube.com/watch?v=-KEO7exvWCw)
+
+	[[4]](http://www.brainkart.com/article/A-Pick-and-Place-Robot_5433/)
+
+	[[5]](https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial)
+
+	[[6]](https://www.elementzonline.com/bluetooth-controlled-pick-place-robot-arduino-and-android-app-based-368)
+
+	[[7]](http://www.electronics-lab.com/arduino-pick-n-place-android-robot/)
+
+	[[8]](https://www.quora.com/What-is-the-Arduino-program-for-a-pick-and-place-robo9.)
+	
+        [[9]](https://www.hackster.io/twob/bluetooth-controlled-pick-and-place-robot-7f7814)
+
+	[[10]](http://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/)
+
+	[[11]](https://thestempedia.com/project/pick-place-robotic-arm/)
+
+	[[12]](http://www.efxkits.com/pick-n-place-robotic-arm-and-movement-controlled-by-android-wirelessly)
+
+	[[13]](https://www.skyfilabs.com/workshops/robotic-arm)
 
 
 
@@ -674,24 +690,29 @@ DIY Reference-
 	
       
 
-Collectors-(https://docs.oracle.com/javase/8/docs/api/java/util/stream/Collectors.html)|
-
-Rover -https://www.rover.com/
-
-End effector-https://whatis.techtarget.com/definition/end-effector
-
-Actuator- https://www.thomasnet.com/articles/pumps-valves-accessories/types-of-actuators
-
-Sensors- https://www.engineersgarage.com/articles/sensors
-
-Arduino Uno R3 board-https://www.trossenrobotics.com/p/arduino-uno.aspx
-
-HC05 or HC06 Bluetooth module-https://arduino-info.wikispaces.com/BlueTooth-HC05-HC06-Modules-How-T
-
-2*L293D motor driver IC-https://robokits.co.in/components/l293d-motor-driver-ic 
+Collectors-[[14]](https://docs.oracle.com/javase/8/docs/api/java/util/stream/Collectors.html)
 
 
-12V Battery-https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html
+Wheel -[[15]](https://www.tirerack.com/content/tirerack/desktop/en/packages.html)
+
+
+End Effector -[[16]](https://whatis.techtarget.com/definition/end-effector)
+
+
+Actuator- [[17]](https://www.thomasnet.com/articles/pumps-valves-accessories/types-of-actuators)
+
+
+Sensors- [[18]](https://www.engineersgarage.com/articles/sensors)
+
+
+
+Arduino Uno R3 board-[[19]](https://www.trossenrobotics.com/p/arduino-uno.aspx)
+
+HC05 or HC06 Bluetooth module-[[20]](https://arduino-info.wikispaces.com/BlueTooth-HC05-HC06-Modules-How-T)
+2*L293D motor driver IC-[[21]](https://robokits.co.in/components/l293d-motor-driver-ic)
+
+12V Battery-[[22]](https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html))
+
 
 Pick and Place Robot,FIG 1.1-( https://hackster.imgix.net/uploads/attachments/385163/_6nloPN8LYo.2Q%3D%3D?auto=compress%2Cformat&w=900&h=675&fit=min)
 
