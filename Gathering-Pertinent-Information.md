@@ -190,10 +190,21 @@ Here they used mobile app to give command to robot to move in all direction and 
 _**SOME OF THE DIY THAT WE SURFED ON THE WEB-**_ 
 
 1.	https://www.youtube.com/watch?v=-KEO7exvWCw
-2.	https://www.youtube.com/watch?v=5DF0G3qc4DY	
+
+
+
+2.	https://www.youtube.com/watch?v=5DF0G3qc4DY
+
+
+	
 3.	https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot
-4.	https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot
+
+
+
+
 5.	http://www.brainkart.com/article/A-Pick-and-Place-Robot_5433/
+
+
 6.	https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial
 7.	https://www.elementzonline.com/bluetooth-controlled-pick-place-robot-arduino-and-android-app-based-368
 8.	http://www.electronics-lab.com/arduino-pick-n-place-android-robot/
@@ -632,36 +643,38 @@ REFERENCES-
 
 https://www.hackster.io/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06
 
-        https://www.youtube.com/watch?v=-KEO7exvWCw
 
-	https://www.youtube.com/watch?v=5DF0G3qc4DY	
+DIY Reference-
 
-	https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot
 
-	https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot
+1.	https://www.youtube.com/watch?v=5DF0G3qc4DY
 
-	http://www.brainkart.com/article/A-Pick-and-Place-Robot_5433/
+2.	https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot
+3.	https://www.youtube.com/watch?v=-KEO7exvWCw
 
-	https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial
+4.	http://www.brainkart.com/article/A-Pick-and-Place-Robot_5433/
+5.	https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial
+6.	https://www.elementzonline.com/bluetooth-controlled-pick-place-robot-arduino-and-android-app-based-368
+7.	http://www.electronics-lab.com/arduino-pick-n-place-android-robot/
+8.	https://www.quora.com/What-is-the-Arduino-program-for-a-pick-and-place-robot
+9.	https://www.hackster.io/twob/bluetooth-controlled-pick-and-place-robot-7f7814
+10.	http://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/
+11.	https://thestempedia.com/project/pick-place-robotic-arm/
+12.	http://www.efxkits.com/pick-n-place-robotic-arm-and-movement-controlled-by-android-wirelessly
+13.	https://www.skyfilabs.com/workshops/robotic-arm
 
-	https://www.elementzonline.com/bluetooth-controlled-pick-place-robot-arduino-and-android-app-based-368
 
-	http://www.electronics-lab.com/arduino-pick-n-place-android-robot/
 
-	https://www.quora.com/What-is-the-Arduino-program-for-a-pick-and-place-robot
 
-	https://www.hackster.io/twob/bluetooth-controlled-pick-and-place-robot-7f7814
 
-	http://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/
 
-	https://thestempedia.com/project/pick-place-robotic-arm/
 
-	http://www.efxkits.com/pick-n-place-robotic-arm-and-movement-controlled-by-android-wirelessly
+       
 
-	https://www.skyfilabs.com/workshops/robotic-arm
+	
       
 
-COllectors-(https://docs.oracle.com/javase/8/docs/api/java/util/stream/Collectors.html)|
+Collectors-(https://docs.oracle.com/javase/8/docs/api/java/util/stream/Collectors.html)|
 
 Rover -https://www.rover.com/
 
