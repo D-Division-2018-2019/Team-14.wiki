@@ -135,27 +135,27 @@
 
 
 
-_**# INTRODUCTION**_ 
+## # _**# INTRODUCTION**_ 
 
 Robots are the things that consists of mechanical and electronical components and works according to the computer applications 
 They speed up the task and perform work which are difficult for humans
 Here there is one such robot called PICK AND PLACE robot
 
-PICK AND PLACE ROBOT 
+## PICK AND PLACE ROBOT 
 
 Pick and place robot is the one which is used for picking objects placing in our desired position.
 These robots are used when there is a risk of damage to the object when picked by the human or which is risk for  a human to pick the object 
 Nowadays Pick and place robot are used in every sector of manufacturing and working process
 So the wide commonly uses of pick and placerobots are 
-1.ASSEMBLY:used for assembling objects 
- 2.PACKING:used in high speed packing of products
-3.INTERSEPTION: Pick and place robots are fixed with high advanced vision systems to grab while packing(damage parts or products )
-4.BIN PICKING : in this case the robot is used for separating identical parts when they are mixed with other kind of parts with the help of vision systems. [[25]](https://www.robotics.org/blog-article.cfm/Pick-and-Place-Robots-What-Are-They-Used-For-and-How-Do-They-Benefit-Manufacturers/88)
+ 1.ASSEMBLY:used for assembling objects 
+  2.PACKING:used in high speed packing of products
+ 3.INTERSEPTION: Pick and place robots are fixed with high advanced vision systems to grab while packing(damage parts or products )
+ 4.BIN PICKING : in this case the robot is used for separating identical parts when they are mixed with other kind of parts with the help of vision systems. [[25]](https://www.robotics.org/blog-article.cfm/Pick-and-Place-Robots-What-Are-They-Used-For-and-How-Do-They-Benefit-Manufacturers/88)
 
 
-SOME EXISTING SOLUTIONS TO THE PROBLEM:
+## SOME EXISTING SOLUTIONS TO THE PROBLEM:
 
-1.BLUETOOTH CONTROL PICK AND PLACE ROBOT
+_1.BLUETOOTH CONTROL PICK AND PLACE ROBOT_
 
 In this existing solution 
 Here they have built a two WD ROBOT with a robotic arm on it controlled from a mobile app over Bluetooth connection 
@@ -164,7 +164,7 @@ They are using Bluetooth module which is connected to a mobile app. [[30]](https
 
 
 
-2.GESTURE CONTROLLED TRAINABLE ARDUINO ROBOT ARM VIA BLUETOOTH
+_2.GESTURE CONTROLLED TRAINABLE ARDUINO ROBOT ARM VIA BLUETOOTH_
 
 
 
@@ -189,35 +189,35 @@ Here they used mobile app to give command to robot to move in all direction and 
 
 _**SOME OF THE DIY THAT WE SURFED ON THE WEB-**_ 
 
-	(https://www.youtube.com/watch?v=-KEO7exvWCw)
+	https://www.youtube.com/watch?v=-KEO7exvWCw
 
 
-	(https://www.youtube.com/watch?v=5DF0G3qc4DY)
+	https://www.youtube.com/watch?v=5DF0G3qc4DY
 
 
-	(https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot)
+	https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot
 
 
-	(https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot)
+	https://www.engineersgarage.com/contribution/cell-phone-controlled-pick-and-place-robot
 
 
-	(https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial) 
+	https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial 
  
-	(https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial)
+        https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial
 
-        (http://www.electronics-lab.com/arduino-pick-n-place-android-robot/)
+        http://www.electronics-lab.com/arduino-pick-n-place-android-robot/
 
-	(https://www.quora.com/What-is-the-Arduino-program-for-a-pick-and-place-robot)
+	https://www.quora.com/What-is-the-Arduino-program-for-a-pick-and-place-robot
 
-	(https://www.hackster.io/twob/bluetooth-controlled-pick-and-place-robot-7f7814)
+	https://www.hackster.io/twob/bluetooth-controlled-pick-and-place-robot-7f7814
 
-	(http://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/)
+	http://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/
 
-	(https://thestempedia.com/project/pick-place-robotic-arm/)
+	https://thestempedia.com/project/pick-place-robotic-arm/
 
-	(http://www.efxkits.com/pick-n-place-robotic-arm-and-movement-controlled-by-android-wirelessly)
+	http://www.efxkits.com/pick-n-place-robotic-arm-and-movement-controlled-by-android-wirelessly
 
-	(https://www.skyfilabs.com/workshops/robotic-arm)
+	https://www.skyfilabs.com/workshops/robotic-arm
 
 
 
