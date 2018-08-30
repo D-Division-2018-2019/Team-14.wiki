@@ -1,5 +1,24 @@
+INTRODUCTION
+
+A PICK AND PLACE ROBOT is a machine/devise that helps us to pick up objects and place it where ever it is required to be placed. It reduces human labor and increases the work efficiency. The work assigned happens at a faster rate hence wasting of time is minimum. This robot is has various application in the production/manufacturing industry. It is mainly used for wrapping, packing, lifting lighter objects like a small boxes to heavy items like cars, steel. etc. Now a days it is being used even in the medical fields. In this era of automation such kind of robots have gained a great significance as the technology is shooting to the sky. [[1]](https://www.universal-robots.com/applications/pick-and-place/) 
+
+![PICK AND PLACE ROBOT FIG - 1](https://siemensplm.i.lithium.com/t5/image/serverpage/image-id/44436i80B38DFA3ABAE8DD/image-size/large?v=1.0&px=999) [[2]](https://siemensplm.i.lithium.com/t5/image/serverpage/image-id/44436i80B38DFA3ABAE8DD/image-size/large?v=1.0&px=999)
+
+                     PICK AND PLACE ROBOT FIG - 1    
+
+EXISTING SOLUTIONS - 1
+
+PICK AND PLACE ROBOT is widely used in many of the automobile industries. Due to the rise in the demands for automobile in this generation, manual work will not satisfy the needs quickly. But, if we make use of a machine which would reduce the human labor burden and increase the efficiency we can meet the needs quickly. Therefore in the automobile industries PICK AND PLACE ROBOTS are used to pick and place the materials on the conveyor belts, they are used in assembling the parts of the vehicle and they are also used in wrapping and packaging of the finished goods. This robot has been provided with vision which will help it to identify the objects from a certain distance and it can make its move. This way the rate of production also can be increased. These robots have a great RETURN ON INVESTMENTS(ROI). To conclude, these robots have a great significance in the automobile industries as of now. [[3]](https://www.youtube.com/watch?v=J_8OnDsQVZE) 
+
+![](http://www.automotiveproductsfinder.com/Uploadimage/101899_2_500.gif) 
+
+                         FIG 2 ROBOTS USED IN CAR INDUSTRY     
+
+EXISTING SOLUTIONS - 2
 
 
+
+ 
 
 
 
