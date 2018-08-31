@@ -1,11 +1,11 @@
-INTRODUCTION
+**# INTRODUCTION**
 
-A PICK AND PLACE ROBOT is a machine/devise that helps us to pick up objects and place it where ever it is required to be placed. It reduces human labor and increases the work efficiency. The work assigned happens at a faster rate hence wasting of time is minimum. This robot is has various application in the production/manufacturing industry. It is mainly used for wrapping, packing, lifting lighter objects like a small boxes to heavy items like cars, steel. etc. Now a days it is being used even in the medical fields. In this era of automation such kind of robots have gained a great significance as the technology is shooting to the sky. [[1]](https://www.universal-robots.com/applications/pick-and-place/) 
+_A PICK AND PLACE ROBOT_ is a machine/devise that helps us to pick up objects and place it where ever it is required to be placed. It reduces human labor and increases the work efficiency. The work assigned happens at a faster rate hence wasting of time is minimum. This robot is has various application in the production/manufacturing industry. It is mainly used for wrapping, packing, lifting lighter objects like a small boxes to heavy items like cars, steel. etc. Now a days it is being used even in the medical fields. In this era of automation such kind of robots have gained a great significance as the technology is shooting to the sky. [[1]](https://www.universal-robots.com/applications/pick-and-place/) 
 
 ![PICK AND PLACE ROBOT FIG - 1](https://siemensplm.i.lithium.com/t5/image/serverpage/image-id/44436i80B38DFA3ABAE8DD/image-size/large?v=1.0&px=999) [](https://siemensplm.i.lithium.com/t5/image/serverpage/image-id/44436i80B38DFA3ABAE8DD/image-size/large?v=1.0&px=999)<br>
    PICK AND PLACE ROBOT FIG - 1 [2]
 
-EXISTING SOLUTIONS - 1
+**_EXISTING SOLUTIONS - 1_**
 
 PICK AND PLACE ROBOT is widely used in many of the automobile industries. Due to the rise in the demands for automobile in this generation, manual work will not satisfy the needs quickly. But, if we make use of a machine which would reduce the human labor burden and increase the efficiency we can meet the needs quickly. Therefore in the automobile industries PICK AND PLACE ROBOTS are used to pick and place the materials on the conveyor belts, they are used in assembling the parts of the vehicle and they are also used in wrapping and packaging of the finished goods. This robot has been provided with vision which will help it to identify the objects from a certain distance and it can make its move. This way the rate of production also can be increased. These robots have a great RETURN ON INVESTMENTS(ROI). To conclude, these robots have a great significance in the automobile industries as of now. [[3]](https://www.youtube.com/watch?v=J_8OnDsQVZE) 
 
@@ -13,7 +13,7 @@ PICK AND PLACE ROBOT is widely used in many of the automobile industries. Due to
 
                          FIG 2 ROBOTS USED IN CAR INDUSTRY [4]    
 
-EXISTING SOLUTIONS - 2
+_**EXISTING SOLUTIONS - 2**_
 
 
 This is a PICK AND PLACE ROBOT which is controlled by our smartphone through BLUETOOTH. In the sense, the command that the user gives is sensed by the robot with the help of the bluetooth. When we press a control button the signal is transmitted through bluetooth. It uses a HC-05 bluetooth module to do this work. The received data from the user has to be processed and understood by the robot, Therefore it takes the help of the MICROCONTROLLER. The microcontroller signals are then sent to the MOTOR DRIVER IC, which will enable the robot to move in the direction given by the user. [[5]](https://www.hackster.io/twob/bluetooth-controlled-pick-and-place-robot-7f7814)
@@ -24,7 +24,7 @@ This is a PICK AND PLACE ROBOT which is controlled by our smartphone through BLU
        BLUETOOTH CONTROLLED ROBOT FIG - 3 [6]
 
 
-SOME EXISTING SOLUTIONS - 3
+_**SOME EXISTING SOLUTIONS - 3**_
 
 SMALL PICK AND PLACE ROBOTS are used used usually when the product to be lifted is very small and the distance that the robot has to cover is minimum. Application of these robots may include, packing of small boxes, collecting chocolates and filling them up in a small box, or lifting small items from the moving belt and placing them in a box. etc. These kind of robots come very handy on the small scale industries where the load which has to be lifted is very less. [[7]](https://www.granta-automation.co.uk/news/what-are-the-different-types-of-pick-and-place-robots/) 
 
@@ -34,7 +34,7 @@ SMALL PICK AND PLACE ROBOTS are used used usually when the product to be lifted 
     SMALL PICK AND PLACE ROBOT FIG - 4 [8]
 
 
-SOME EXISTING SOLUTIONS - 4
+**_SOME EXISTING SOLUTIONS - 4_**
 
 LARGE PICK AND PLACE ROBOTS are mostly used in the large scale industries where in the production is very high and has great amount of load to carry. These kind of robots have an application is industries like, automobile, cargo. etc.
 When the load weight ranges from 100KG to 1000KG large pick and place robots are preffered. Main work of this robot is to lift the vehicle to the production line and once the parts are attached it has to place it on to the other side and repeat the same task. Or it moves huge sheets of glass, steel to the production line where the various processes are carried out with them and then they are moved and the process is repeated. Large pick and place robots are of great significance in the large scale manufacturing industries without which we can`t imagine production shooting to the skies. [[9]](https://www.granta-automation.co.uk/news/what-are-the-different-types-of-pick-and-place-robots/) 
@@ -44,7 +44,7 @@ When the load weight ranges from 100KG to 1000KG large pick and place robots are
    LARGE PICK AND PLACE ROBOT FIG - 5 [10]
 
 
-SOME EXISTING SOLUTIONS - 5 
+_**SOME EXISTING SOLUTIONS - 5 **_
 
 RF CONTROLLED PICK AND PLACE ROBOT basically works on the radio frequency signals. The transmitter has a keypad which is is connected to the microcontroller.  Any whole number we press on the keypad is converted to 4 digits of the binary by the microcontroller so that it can understand the commands given by the user. After this the microcontroller send parallel output to the encoder. Later on, the encoder will convert the signal received to serial data and feeds it to the transmitter. 
 
@@ -54,7 +54,7 @@ On the receiver side there is a decoder which is connected to the microcontrolle
 
 RF CONTROLLED PICK AND PLACE ROBOT FIG - 6 [12]
 
-SOME OF THE DIY PROJECTS - 
+# SOME DIY PROJECTS - 
 
 1. In this DIY they have made a simple pick and place robot using minimum material. They have made use of spur gears, shafts, high speed dc motors, a gripper. This is a stationary robot which has a single arm.
 
@@ -111,7 +111,7 @@ https://www.briandorey.com/post/diy-pick-and-place-v2-project-complete
 
 
 
-_**Table 1 Information collected by various sources **_
+# Table 1 Information collected by various sources 
 
 
 SL.no|Components or Parts used|Mechanism/working principle Identified|Links|
@@ -129,7 +129,7 @@ SL.no|Components or Parts used|Mechanism/working principle Identified|Links|
 
 
 
-ARDUINO UNO R3 - 
+_**ARDUINO UNO R3 -**_ 
 
 Arduino UNO R3 is a microcontroller based on ATmega 328P. This board has 14 digital input/output pins, 6 analog input/output pins, a USB Connection, a power port, and a reset button on it. This board operates on 5v electricity.
 It has a clock speed of 16MHz.
@@ -137,7 +137,7 @@ It`s dimensions are 68.6*53.4 (in mm) and is weighs about 24gm.[[13]](https://st
 
        ARDUINO BOARD FIG - 7 [14]
 
-DC MOTOR -
+_**DC MOTOR -**_
 
 A DC Motor is a devise that converts electrical energy to mechanical energy. It runs on direct current.
 Most of the DC Motors rely upon the forces produced by the magnetic field. Most of the DC Motors have the same internal mechanisms. A practical DC motor will have a windings in them to provide the flux and the aram will act as a conductor.
@@ -147,7 +147,7 @@ In the DC Motor, input is voltage and the output is torque.[[15]](https://www.el
        DC MOTOR FIG - 8 [16]
 
 
-BT MODULE -
+_**BT MODULE -**_
 
 Bluetooth Module is a SPP(Serial Port Protocol) module.
 It is basically desgined for wirless communication. It has sensitivity of -80dBm, has a capcity of 4dBm transmission,it consumes low power and it has an antenne.
@@ -155,7 +155,7 @@ This module is a fully qualified bluetooth V2.0+EDR. This devise is very small i
 
              BT MODULE FIG - 9 [18]
 
-MOTOR DRIVER IC - 
+_**MOTOR DRIVER IC - **_
 
 A Motor Driver IC is a very small amplifier. The main function of this is that it takes low current-signal and converts it to a high current-signal which is sufficient to drive the motor.
 There are many kinds of driver motors.
@@ -175,7 +175,7 @@ and many more. [[19]](http://www.oddwires.com/l293d-stepper-motor-controller-dri
 
 
 
-SENSORS AND ACTUATORS -
+_**SENSORS AND ACTUATORS -**_
 
 Sensors sense the things in our surroundings and gives the accurate outputs where as actuators provides mechanical responses given by the sensors to the actuators.
 In some of the cases sensors are used as actuators and vice-versa.
@@ -216,7 +216,7 @@ ex-microphone.[[21]](http://www.efxkits.com/blog/various-types-of-sensors-applic
 
 
 
-DIRECT SOLUTION –
+# DIRECT SOLUTION –
 
 We can build a robot which can be remotely controlled on a chassis. ![](https://hackster.imgix.net/uploads/attachments/385163/_6nloPN8LYo.2Q%3D%3D?auto=compress%2Cformat&w=900&h=675&fit=min)
 
@@ -224,7 +224,7 @@ We can build a robot which can be remotely controlled on a chassis. ![](https://
 
 
 
-Some components which are used in this project are as follows –
+_**Some components which are used in this project are as follows –**_
 
 1.	Arduino UNO and Genuino UNO  x 1
 
@@ -244,14 +244,14 @@ Some components which are used in this project are as follows –
 
 
 
-Required Software Apps –
+_**Required Software Apps –**_
 
 1.	Arduino IDE
 
 2.	MIT App Inventor
 
 
-Required handtools –
+_**Required handtools –**_
 
 1.	Soldering iron (generic)
 
@@ -265,7 +265,7 @@ In this project we will be using a Bluetooth module which will be connected to t
               THE ROBOT FIG - 13 [24]
 
 
-Hardware –
+_**Hardware –**_
 
 This project will require some simple and easy assembly.
  At the end the assembly should look similar to this.
@@ -300,7 +300,7 @@ It helps us to integrate many components together and build the most advanced ar
 
 
 
-THE BLUETOOTH MODULE –
+**_THE BLUETOOTH MODULE –_**
 
 A Bluetooth Module is usually a hardware devise that help us to communicate wirelessly with our systems or sometimes it maybe with devises like headphones, mobiles, watches. etc. 
 
@@ -316,6 +316,7 @@ The Bluetooth Module has a total of 6 pins but, we will be using only 4 pins (RX
 
 
 NOW WHAT WE DO IS  -
+
 1.	We will connect +5 pin of the BT Module to the 5v on the Arduino Board.
 
 2.	GND pin of the BT Module to the GND of the Arduino Board.
@@ -330,7 +331,7 @@ NOW WHAT WE DO IS  -
 
      CONNECTIONS FIG - 18 [29]
 
-SENDING AND RECEIVING –
+_**SENDING AND RECEIVING –**_
 
 A servo motor is rotary or a linear actuator which helps us to precisely control the angle, velocity and acceleration.
 
@@ -347,7 +348,7 @@ The servo motors consists of 3 wires, Red(+), Brown(-), Yellow(SIGNAL)
 
 
 
-THE DC MOTORS –
+_**THE DC MOTORS –**_
 
 A DC Motor is a devise that converts electrical energy into mechanical energy. All the electro-mechanic movements that we see in our surroundings is mainly due to these DC Motors. These DC Motors have a great RPM which helps us to cotrol the arms and wheels of the robot. 
 The DC Motor does not have any sort of polarity (+/-) , If we reverse our connections then the motor movement direction will be changed.
@@ -357,7 +358,9 @@ The DC Motor does not have any sort of polarity (+/-) , If we reverse our connec
  THE DC MOTOR FIG - 19 [30]
 
 
-After we add the DC Motors to the circuit we should connect the MOTOR SHIELD to the motors. We should now give the power supply to the robot after which it will be ready to receive the commands from the user and will be able to perform.
+After we add the DC Motors to the circuit we should connect the MOTOR SHIELD to the motors. We should now give the power supply to the robot after which it will be ready to receive the commands from the user and will be able to perform. ![](https://hackster.imgix.net/uploads/attachments/366734/pic_and_place_robot_bb_EjUNOqWCtA.jpg)
+
+       CIRCUIT DIAGRAM FIG - 20 [31]
 
 
 
@@ -602,7 +605,9 @@ Sl.no|Name of the component|MRP|Online price|
 
 
 
-REFERENCES-
+# REFERENCES-
+
+_**INFORMATION AND IMAGES RETRIEVED FROM:**_
 
 
  [[1]](https://www.universal-robots.com/applications/pick-and-place/) (https://www.universal-robots.com/applications/pick-and-place/) 
@@ -664,6 +669,10 @@ REFERENCES-
 [[29]](https://hackster.imgix.net/uploads/attachments/385194/img_8747_ANTlhC0qbX.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)(https://hackster.imgix.net/uploads/attachments/385194/img_8747_ANTlhC0qbX.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
 
 [[30]](https://hackster.imgix.net/uploads/attachments/385213/img_8724_3I5XuP3Ico.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)(https://hackster.imgix.net/uploads/attachments/385213/img_8724_3I5XuP3Ico.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
+[[31]](https://hackster.imgix.net/uploads/attachments/366734/pic_and_place_robot_bb_EjUNOqWCtA.jpg)(https://hackster.imgix.net/uploads/attachments/366734/pic_and_place_robot_bb_EjUNOqWCtA.jpg)
+
 
 
 
