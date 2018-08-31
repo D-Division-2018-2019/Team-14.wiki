@@ -81,6 +81,28 @@ https://www.youtube.com/watch?v=D_x6r8lFoCE
 https://www.briandorey.com/post/diy-pick-and-place-v2-project-complete
 
 
+
+Sl.no|Name of the component|MRP|Online price|
+-----|---------------------|---|------------|
+1.|                         |   |            |
+2.|                         |    |            |
+3.|                         |    |            |
+4.|                         |    |            |
+5.|                         |    |            |
+6.|                         |    |            |
+7.|                         |    |            |
+8.|                         |    |            |
+9.|                         |    |            |
+10.|                        |    |            |
+---|    TOTAL               |    |            |
+   
+
+           
+
+
+
+
+
  
 
 
