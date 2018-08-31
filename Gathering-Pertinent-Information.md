@@ -82,135 +82,6 @@ https://www.briandorey.com/post/diy-pick-and-place-v2-project-complete
 
 
 
-Sl.no|Name of the component|MRP|Online price|
------|---------------------|---|------------|
-1.|                         |   |            |
-2.|                         |    |            |
-3.|                         |    |            |
-4.|                         |    |            |
-5.|                         |    |            |
-6.|                         |    |            |
-7.|                         |    |            |
-8.|                         |    |            |
-9.|                         |    |            |
-10.|                        |    |            |
----|    TOTAL               |    |            |
-   
-
-           
-
-
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -254,6 +125,416 @@ SL.no|Components or Parts used|Mechanism/working principle Identified|Links|
 7.|HC05 or HC06 Bluetooth module|Transfers and exchanges data from fixed to mobile devices n vice-versa         |https://arduino-info.wikispaces.com/BlueTooth-HC05-HC06-Modules-How-T|
 8.|2*L293D motor driver IC| Controls the motor|https://robokits.co.in/components/l293d-motor-driver-ic|
 9.|12V Battery|Power supply|https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DIRECT SOLUTION –
+
+We can build a robot which can be remotely controlled on a chassis. ![](https://hackster.imgix.net/uploads/attachments/385163/_6nloPN8LYo.2Q%3D%3D?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+              PICK AND PLACE ROBOT PROTOTYPE FIG - 7 [13]
+
+
+
+Some components which are used in this project are as follows –
+
+1.	Arduino UNO and Genuino UNO  x 1
+
+2.	Robotic arm with gripper and base x 1
+
+3.	Bluetooth Module HC-05 x 1
+
+4.	Chassis Kit x 1
+
+5.	Some rechargeable batteries x 1
+
+6.	7.4v battery x 1
+
+7.	Mini Breadboard x 1
+
+8.	Jumper wire (generic) x 1
+
+
+
+Required Software Apps –
+
+1.	Arduino IDE
+
+2.	MIT App Inventor
+
+
+Required handtools –
+
+1.	Soldering iron (generic)
+
+TO BEGIN WITH…
+
+We should first of all understand how the robot is going to take commands from the user. 
+In this project we will be using a Bluetooth module which will be connected to the mobile android app, which we are going to build later on.
+ So now, we must understand that we will be sending the commands through Bluetooth.         
+![](https://hackster.imgix.net/uploads/attachments/385171/robot_AQiWqKs7wA.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+              THE ROBOT FIG - 8 [14]
+
+
+Hardware –
+
+This project will require some simple and easy assembly.
+ At the end the assembly should look similar to this.
+ ![]( https://hackster.imgix.net/uploads/attachments/385172/img_8669_lEpG1A6y1E.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+ 
+                          ASSEMBLY FIG - 9 [15] 
+
+
+
+The MOTOR SHIELD(Arduino UNO) will let us to communicate with our motors that will be installed. If we do the mistake of connecting the motors directly to the Arduino Board, it will catch fire. Because every motor will require minimum of 80MA current. But the Arduino can provide up to 40MA which is a lot for the motor to handle.
+
+ ![]( https://hackster.imgix.net/uploads/attachments/385184/img_8686_NZxBjO5byc.JPG?auto=compress%2Cformat&w=680&h=510&fit=max) 
+
+                  MOTOR SHIELD FIG - 10 [16]
+
+
+
+The MOTOR SHIELD will help us control 4 motors in the setup, at a speed of 8-bits selection.
+We have to solder some of the pin header on the board.
+Now, wee need to attach the MOTOR SHILED to the Arduino 
+
+
+Arduino has both physical and a programmable circuit. It is commonly called as a microcontroller.
+It helps us to integrate many components together and build the most advanced article. It is an IDE (Integrated Development Environment) which will run on our systems by which we can write the required code and upload it to the board and see the results physically happening.
+
+![](https://hackster.imgix.net/uploads/attachments/385188/img_8740_69h28Zy3Jf.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+ 
+    ARDUINO UNO AND MOTOR SHIELD FIG - 11 [17]
+
+
+
+
+
+
+THE BLUETOOTH MODULE –
+
+A Bluetooth Module is usually a hardware devise that help us to communicate wirelessly with our systems or sometimes it maybe with devises like headphones, mobiles, watches. etc. 
+
+
+ So here the Bluetooth Module acts as a bridge between the user and the robot to transmit orders and do the task. The transmission of the signal happens wirelessly and remotely. The user does not have to literally go and talk to the robot instead he can give commands through this wireless module(Bluetooth).
+
+![](https://hackster.imgix.net/uploads/attachments/385191/img_8737_8Vlq20aAIe.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+       THE BLUETOOTH MODULE FIG - 12 [18]
+
+The Bluetooth Module has a total of 6 pins but, we will be using only 4 pins (RX-TX-GND-+5)
+
+
+
+NOW WHAT WE DO IS  -
+1.	We will connect +5 pin of the BT Module to the 5v on the Arduino Board.
+
+2.	GND pin of the BT Module to the GND of the Arduino Board.
+
+3.	RX pin of the BT Module to the TX of Arduino Board.
+
+4.	TX pin of the BT Module to the RX of the Arduino Board.
+
+
+
+![](https://hackster.imgix.net/uploads/attachments/385194/img_8747_ANTlhC0qbX.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+     CONNECTIONS FIG - 13 [19]
+
+SENDING AND RECEIVING –
+
+A servo motor is rotary or a linear actuator which helps us to precisely control the angle, velocity and acceleration.
+
+The servo motors consists of 3 wires, Red(+), Brown(-), Yellow(SIGNAL)
+
+1.	The red wire is connected to the positive side of the external battery.
+
+2.	The brown is connected to the negative end of the external battery.
+
+3.	The yellow is connected to and of the pins on the Arduino Board.
+
+
+
+
+
+
+THE DC MOTORS –
+
+A DC Motor is a devise that converts electrical energy into mechanical energy. All the electro-mechanic movements that we see in our surroundings is mainly due to these DC Motors. These DC Motors have a great RPM which helps us to cotrol the arms and wheels of the robot. 
+The DC Motor does not have any sort of polarity (+/-) , If we reverse our connections then the motor movement direction will be changed.
+
+![](https://hackster.imgix.net/uploads/attachments/385213/img_8724_3I5XuP3Ico.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+ THE DC MOTOR FIG - 14 [20]
+
+
+After we add the DC Motors to the circuit we should connect the MOTOR SHIELD to the motors. We should now give the power supply to the robot after which it will be ready to receive the commands from the user and will be able to perform.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sl.no|Name of the component|MRP|Online price|
+-----|---------------------|---|------------|
+1.|   ARDUINO UNO R3         | 500              |  350          |
+2.|   HC05 BT MODULE                      | 529  |     240       |
+3.|  CHASSIS                       |350    |    200        |
+4.|   BATTERY                      | 300   |  180          |
+5.|       SENSORS                  |  500  |  300          |
+6.|    WHEELS                     | 200   |    180        |
+7.|    ACUATORS                     | -   |     -       |
+8.|     MOTOR DRIVER IC                    | 200   |  156          |
+9.| LED                        |  50  | 23           |
+10.|           WIRES           |380    | 200           |
+---|    TOTAL               | 2809   |  1829          |
+   
 
 
 
