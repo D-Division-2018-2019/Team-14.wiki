@@ -159,15 +159,15 @@ _**Table 1 Information collected by various sources **_
 
 SL.no|Components or Parts used|Mechanism/working principle Identified|Links|
 -----|------------------------|--------------------------------------|-----|
-1.|Controller| -              |(https://docs.oracle.com/javase/8/docs/api/java/util/stream/Collectors.html)|             
-2.|Wheel|                     |https://www.tirerack.com/content/tirerack/desktop/en/packages.html|
-3.|End effector|               |https://whatis.techtarget.com/definition/end-effecto|
-4.|Actuators|                  |https://www.thomasnet.com/articles/pumps-valves-accessories/types-of-actuators|
-5.|Sensors|                    |https://www.engineersgarage.com/articles/sensors|
-6.|Arduino Uno R3 board|       |https://www.trossenrobotics.com/p/arduino-uno.aspx|
-7.|HC05 or HC06 Bluetooth module|          |https://arduino-info.wikispaces.com/BlueTooth-HC05-HC06-Modules-How-T|
-8.|2*L293D motor driver IC|          |https://robokits.co.in/components/l293d-motor-driver-ic|
-9.|12V Battery|                |https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html|
+1.|Controller|It manages,directs,controlles the different parts of the machine|(https://docs.oracle.com/javase/8/docs/api/java/util/stream/Collectors.html)|             
+2.|Wheel|helps in the movement of the robot              |https://www.tirerack.com/content/tirerack/desktop/en/packages.html|
+3.|End effector|As it is attached to the end arm which interacts with the environment               |https://whatis.techtarget.com/definition/end-effecto|
+4.|Actuators|It is  motor which moves or controlles the system |https://www.thomasnet.com/articles/pumps-valves-accessories/types-of-actuators|
+5.|Sensors|Estimates the robot's condition|https://www.engineersgarage.com/articles/sensors|
+6.|Arduino Uno R3 board|It is the microcontroller|https://www.trossenrobotics.com/p/arduino-uno.aspx|
+7.|HC05 or HC06 Bluetooth module|Transfers and exchanges data from fixed to mobile devices n vice-versa         |https://arduino-info.wikispaces.com/BlueTooth-HC05-HC06-Modules-How-T|
+8.|2*L293D motor driver IC| Controls the motor|https://robokits.co.in/components/l293d-motor-driver-ic|
+9.|12V Battery|Power supply|https://www.batterymart.com/c-04-12-volt-sealed-lead-acid-batteries.html|
 
 
 
