@@ -358,7 +358,8 @@ The DC Motor does not have any sort of polarity (+/-) , If we reverse our connec
  THE DC MOTOR FIG - 19 [30]
 
 
-After we add the DC Motors to the circuit we should connect the MOTOR SHIELD to the motors. We should now give the power supply to the robot after which it will be ready to receive the commands from the user and will be able to perform. ![](https://hackster.imgix.net/uploads/attachments/366734/pic_and_place_robot_bb_EjUNOqWCtA.jpg)
+After we add the DC Motors to the circuit we should connect the MOTOR SHIELD to the motors. We should now give the power supply to the robot after which it will be ready to receive the commands from the user and will be able to perform. 
+![](https://hackster.imgix.net/uploads/attachments/366734/pic_and_place_robot_bb_EjUNOqWCtA.jpg)
 
        CIRCUIT DIAGRAM FIG - 20 [31]
 
@@ -580,8 +581,7 @@ After we add the DC Motors to the circuit we should connect the MOTOR SHIELD to 
 
 
 
-
-
+# ESTIMATED COST - 
 
 
 
