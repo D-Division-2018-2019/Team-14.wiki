@@ -3,7 +3,7 @@
 _A PICK AND PLACE ROBOT_ is a machine/devise that helps us to pick up objects and place it where ever it is required to be placed. It reduces human labor and increases the work efficiency. The work assigned happens at a faster rate hence wasting of time is minimum. This robot is has various application in the production/manufacturing industry. It is mainly used for wrapping, packing, lifting lighter objects like a small boxes to heavy items like cars, steel. etc. Now a days it is being used even in the medical fields. In this era of automation such kind of robots have gained a great significance as the technology is shooting to the sky. [[1]](https://www.universal-robots.com/applications/pick-and-place/) 
 
 ![PICK AND PLACE ROBOT FIG - 1](https://siemensplm.i.lithium.com/t5/image/serverpage/image-id/44436i80B38DFA3ABAE8DD/image-size/large?v=1.0&px=999) [](https://siemensplm.i.lithium.com/t5/image/serverpage/image-id/44436i80B38DFA3ABAE8DD/image-size/large?v=1.0&px=999)<br>
-   PICK AND PLACE ROBOT FIG - 1 [2]
+   PICK AND PLACE ROBOT FIG.1 [2]
 
 **_EXISTING SOLUTIONS - 1_**
 
@@ -11,7 +11,7 @@ PICK AND PLACE ROBOT is widely used in many of the automobile industries. Due to
 
 ![](http://www.automotiveproductsfinder.com/Uploadimage/101899_2_500.gif) 
 
-                         FIG 2 ROBOTS USED IN CAR INDUSTRY [4]    
+                         ROBOTS USED IN THE CAR INDSUTRIES FIG.2 [4]    
 
 _**EXISTING SOLUTIONS - 2**_
 
@@ -21,7 +21,7 @@ This is a PICK AND PLACE ROBOT which is controlled by our smartphone through BLU
 
 ![](https://hackster.imgix.net/uploads/attachments/216831/cP9TR9VhuseHLPfpevQo.JPG?auto=compress%2Cformat&w=900&h=675&fit=min)
 
-       BLUETOOTH CONTROLLED ROBOT FIG - 3 [6]
+       BLUETOOTH CONTROLLED ROBOT FIG.3 [6]
 
 
 _**SOME EXISTING SOLUTIONS - 3**_
@@ -31,7 +31,7 @@ SMALL PICK AND PLACE ROBOTS are used used usually when the product to be lifted 
 
 ![](http://www.robotics-kejia.com/images/feature0.jpg)
 
-    SMALL PICK AND PLACE ROBOT FIG - 4 [8]
+    SMALL PICK AND PLACE ROBOT FIG.4 [8]
 
 
 **_SOME EXISTING SOLUTIONS - 4_**
@@ -41,7 +41,7 @@ When the load weight ranges from 100KG to 1000KG large pick and place robots are
 
 ![](https://www.foodengineeringmag.com/ext/resources/Issues/2015/January-2015/Rise-of-Automation/fex0115rob3_slide.jpg)
 
-   LARGE PICK AND PLACE ROBOT FIG - 5 [10]
+   LARGE PICK AND PLACE ROBOT FIG.5 [10]
 
 
 _**SOME EXISTING SOLUTIONS - 5 **_
@@ -52,7 +52,7 @@ On the receiver side there is a decoder which is connected to the microcontrolle
 
 ![](https://www.elprocus.com/wp-content/uploads/2013/09/Pick-and-Place-Robot.jpg)
 
-RF CONTROLLED PICK AND PLACE ROBOT FIG - 6 [12]
+RF CONTROLLED PICK AND PLACE ROBOT FIG.6 [12]
 
 # SOME DIY PROJECTS - 
 
@@ -135,7 +135,7 @@ Arduino UNO R3 is a microcontroller based on ATmega 328P. This board has 14 digi
 It has a clock speed of 16MHz.
 It`s dimensions are 68.6*53.4 (in mm) and is weighs about 24gm.[[13]](https://store.arduino.cc/usa/arduino-uno-rev3) ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000066_featured_4.jpg)
 
-       ARDUINO BOARD FIG - 7 [14]
+       ARDUINO BOARD FIG.7 [14]
 
 _**DC MOTOR -**_
 
@@ -144,7 +144,7 @@ Most of the DC Motors rely upon the forces produced by the magnetic field. Most 
 DC Motor can vary in size depending upon the application of the motor. Small DC Motors are used in toys, tools. etc.
 In the DC Motor, input is voltage and the output is torque.[[15]](https://www.electrical4u.com/dc-motor-or-direct-current-motor/) ![](https://www.elprocus.com/wp-content/uploads/2013/06/Geared-DC-Motors.jpg) 
 
-       DC MOTOR FIG - 8 [16]
+       DC MOTOR FIG.8 [16]
 
 
 _**BT MODULE -**_
@@ -153,7 +153,7 @@ Bluetooth Module is a SPP(Serial Port Protocol) module.
 It is basically desgined for wirless communication. It has sensitivity of -80dBm, has a capcity of 4dBm transmission,it consumes low power and it has an antenne.
 This module is a fully qualified bluetooth V2.0+EDR. This devise is very small i.e, 12.7*27(in mm) [[17]](https://www.itead.cc/wiki/Serial_Port_Bluetooth_Module_(Master/Slave)_:_HC-05) ![](https://www.itead.cc/wiki/images/thumb/3/38/HC-05.jpg/400px-HC-05.jpg) 
 
-             BT MODULE FIG - 9 [18]
+             BT MODULE FIG.9 [18]
 
 _**MOTOR DRIVER IC - **_
 
@@ -171,7 +171,7 @@ These Motor Drivers can be found in various applications -
 
 and many more. [[19]](http://www.oddwires.com/l293d-stepper-motor-controller-driver-ic/) ![](https://cdn1.bigcommerce.com/server800/a8995/products/206/images/445/L293D__14459.1342870965.500.500.jpg?c=2) 
 
- MOTOR DRIVER IC FIG - 10 [20]
+ MOTOR DRIVER IC FIG.10 [20]
 
 
 
@@ -183,7 +183,7 @@ ex-microphone.[[21]](http://www.efxkits.com/blog/various-types-of-sensors-applic
 
 ![](http://www.efxkits.com/blog/wp-content/uploads/2017/06/Different-Types-of-Sensors-and-Their-Applications-300x188.jpg)
 
-        SENSORS AND ACTUATORS FIG - 11 [22]
+        SENSORS AND ACTUATORS FIG.11 [22]
 
 
 
@@ -220,7 +220,7 @@ ex-microphone.[[21]](http://www.efxkits.com/blog/various-types-of-sensors-applic
 
 We can build a robot which can be remotely controlled on a chassis. ![](https://hackster.imgix.net/uploads/attachments/385163/_6nloPN8LYo.2Q%3D%3D?auto=compress%2Cformat&w=900&h=675&fit=min)
 
-              PICK AND PLACE ROBOT PROTOTYPE FIG - 12 [23]
+              PICK AND PLACE ROBOT PROTOTYPE FIG.12 [23]
 
 
 
@@ -262,7 +262,7 @@ In this project we will be using a Bluetooth module which will be connected to t
  So now, we must understand that we will be sending the commands through Bluetooth.         
 ![](https://hackster.imgix.net/uploads/attachments/385171/robot_AQiWqKs7wA.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
 
-              THE ROBOT FIG - 13 [24]
+              THE ROBOT FIG.13 [24]
 
 
 _**Hardware –**_
@@ -271,7 +271,7 @@ This project will require some simple and easy assembly.
  At the end the assembly should look similar to this.
  ![]( https://hackster.imgix.net/uploads/attachments/385172/img_8669_lEpG1A6y1E.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
  
-                          ASSEMBLY FIG - 14 [25] 
+                          ASSEMBLY FIG.14 [25] 
 
 
 
@@ -279,7 +279,7 @@ The MOTOR SHIELD(Arduino UNO) will let us to communicate with our motors that wi
 
  ![]( https://hackster.imgix.net/uploads/attachments/385184/img_8686_NZxBjO5byc.JPG?auto=compress%2Cformat&w=680&h=510&fit=max) 
 
-                  MOTOR SHIELD FIG - 15 [26]
+                  MOTOR SHIELD FIG.15 [26]
 
 
 
@@ -293,7 +293,7 @@ It helps us to integrate many components together and build the most advanced ar
 
 ![](https://hackster.imgix.net/uploads/attachments/385188/img_8740_69h28Zy3Jf.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
  
-    ARDUINO UNO AND MOTOR SHIELD FIG - 16 [27]
+    ARDUINO UNO AND MOTOR SHIELD FIG.16 [27]
 
 
 
@@ -309,7 +309,7 @@ A Bluetooth Module is usually a hardware devise that help us to communicate wire
 
 ![](https://hackster.imgix.net/uploads/attachments/385191/img_8737_8Vlq20aAIe.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
 
-       THE BLUETOOTH MODULE FIG - 17 [28]
+       THE BLUETOOTH MODULE FIG.17 [28]
 
 The Bluetooth Module has a total of 6 pins but, we will be using only 4 pins (RX-TX-GND-+5)
 
@@ -329,7 +329,7 @@ NOW WHAT WE DO IS  -
 
 ![](https://hackster.imgix.net/uploads/attachments/385194/img_8747_ANTlhC0qbX.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
 
-     CONNECTIONS FIG - 18 [29]
+     CONNECTIONS FIG.18 [29]
 
 _**SENDING AND RECEIVING –**_
 
@@ -355,13 +355,13 @@ The DC Motor does not have any sort of polarity (+/-) , If we reverse our connec
 
 ![](https://hackster.imgix.net/uploads/attachments/385213/img_8724_3I5XuP3Ico.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
 
- THE DC MOTOR FIG - 19 [30]
+ THE DC MOTOR FIG.19 [30]
 
 
 After we add the DC Motors to the circuit we should connect the MOTOR SHIELD to the motors. We should now give the power supply to the robot after which it will be ready to receive the commands from the user and will be able to perform. 
 ![](https://hackster.imgix.net/uploads/attachments/366734/pic_and_place_robot_bb_EjUNOqWCtA.jpg)
 
-       CIRCUIT DIAGRAM FIG - 20 [31]
+               CIRCUIT DIAGRAM FIG.20 [31]
 
 
 
