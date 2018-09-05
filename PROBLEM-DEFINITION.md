@@ -17,6 +17,8 @@ Sl.NO|QUESTIONS SUCH AS|THIS QUESTION HELPS THE DESIGNER TO|
 7.|What is the estimated cost?|Identify constraints         |
 8.|What are the special features?|                          |
 9.|What special features are needed?|Estimated functions    | 
+10.|What safety features should it have?|
+11.|Should it be portable?|
 
 
 Obtain the information through basic survey and customer interaction and arrive at requirements 
@@ -42,7 +44,7 @@ SL.NO|OBJECTIVES|
 -----|----------|
 1.|Must have specific Dimensions|
 2.|Should be Wireless|
-3.|Must have specified Box size|
+3.|Portability|
 4.|Should have defined Maximum weight|
 
 _**Pair-wise comparison chart(PCC)**_
@@ -51,7 +53,7 @@ Objectives| Dimensions| Wireless| Box size | Maximum weight| score|
 ----------|-----------|---------|----------|---------------|-----|
 Dimensions| ****      |  0      |   0      |    1          |1    |
 Wireless|  1          | ****    |  0       |    1          |2    |
-Box size|  1         | 1       | ****     |  0            | 2    |
+Portablity|  1         | 1       | ****     |  0            | 2    |
 Maximum weight|  0    |0        | 0        |   ****        |0    |
 
 
@@ -61,7 +63,7 @@ _**Rank the objectives in the decreasing order of their importance**_
 
 2. Dimension of the robot
 
-3. Box Size
+3.Portability
 
 4. Wireless
 
@@ -76,6 +78,8 @@ Design a pick and place robot which has specific dimensions ,which is wireless, 
 1. Maximum cost should be 4000
 
 2. Path should not be pre -  defined
+
+3. Should carry box of dimension 7x7
 
 _**Problem definition version 1.2**_
 
@@ -98,6 +102,6 @@ Design a pick and place robot which is shock proof as the safety feature.
 
 **REVISED DEFENITION**
 
-Design a wireless operated PICK AND PLACE ROBOT which can lift up to 500g of weight. The dimension of the robot should be about 20x15(in cm). It has to lift the boxes of size 7x7(in cm).The cost of the robot should not exceed 4000(INR). It should move according to the commands given by the user.It should also include a special feature i,e. it must be SHOCKPROOF.
+Design a wireless operated PICK AND PLACE ROBOT which can lift up to 500g of weight. The dimension of the robot should be about 20x15(in cm). It has to lift the boxes of size 7x7(in cm).The cost of the robot should not exceed 4000(INR). It should move according to the commands given by the user.It should be shockproof, user friendly and it must be portable.
 
 
