@@ -98,6 +98,6 @@ Design a pick and place robot which is shock proof as the safety feature.
 
 **REVISED DEFENITION**
 
-Design a PICK AND PLACE ROBOT with a typical weight and typical dimension which can pick and place the boxes of the given
-size,which can be controlled wirelessly,  whose cost not exceeding 4000(INR) , which moves on given specific path and which is shockproof.
+Design a wireless operated PICK AND PLACE ROBOT which can lift up to 500g of weight. The dimension of the robot should be about 20*15(in cm). It has to lift the boxes of size 7*7(in cm).The cost of the robot should not exceed 4000(INR). It should move according to the commands given by the user.It should also include a special feature i,e. it must be SHOCKPROOF.
+
 
