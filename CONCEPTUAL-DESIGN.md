@@ -11,7 +11,7 @@ _**Inputs and outputs of the system**_
 Inputs|Outputs|
 ------|-------|
 
-1.Switching on/off of the robot|
+
 
 
 
