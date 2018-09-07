@@ -10,6 +10,9 @@ _**Inputs and outputs of the system**_
 
 Inputs|Outputs|
 ------|-------|
+Electricity| Heat,Sound Energy|
+Box|Box|
+Instructions|Performs accordingly|
 
 ![screenshot 8](https://user-images.githubusercontent.com/42384936/45221025-c8b2c900-b2cd-11e8-8d2a-1db42b88dd4c.png)
 
@@ -17,6 +20,34 @@ Inputs|Outputs|
 
 ![screenshot 7](https://user-images.githubusercontent.com/42384936/45219212-d06f6f00-b2c7-11e8-844b-c826cf4003c8.png)
 
+
+1. USER INITIATION
+
+User|Machine|
+----|-------|
+Switch ON|Draws Energy|
+*********|Activates the parts|
+*********|Display Message|
+
+
+
+2. LOADING MATERIAL
+
+User|Machine|
+----|-------|
+Load the box|Sense the box|
+************|Grip the box|
+************|Pick up the box|
+
+3. COMMANDS
+
+User|Machine|
+----|-------|
+Give desired command|Accept the command|
+********************|Read the command|
+********************|Perform accordingly|
+********************|Place the box|
+********************|Display message|
 
 _**GLASS Box**_
 
