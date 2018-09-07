@@ -21,6 +21,15 @@ Instructions|Performs accordingly|
 ![screenshot 7](https://user-images.githubusercontent.com/42384936/45219212-d06f6f00-b2c7-11e8-844b-c826cf4003c8.png)
 
 
+
+Function-1 (User Initiation)|Function-2 (Loading)|Function-3 (Commands)|
+----------------------------|--------------------|---------------------|
+Switch ON|Load Boxes|Grip|
+Switch OFF|*********|Pick|
+**********|*********|Move to the direction as directed by the user|
+**********|*********|Place the box|
+
+
 1. USER INITIATION
 
 User|Machine|
@@ -28,6 +37,7 @@ User|Machine|
 Switch ON|Draws Energy|
 *********|Activates the parts|
 *********|Display Message|
+Switch OFF|Deactivates the parts|
 
 
 
@@ -38,6 +48,7 @@ User|Machine|
 Load the box|Sense the box|
 ************|Grip the box|
 ************|Pick up the box|
+
 
 3. COMMANDS
 
@@ -53,6 +64,35 @@ _**GLASS Box**_
 
 ![img_20180907_180513](https://user-images.githubusercontent.com/42384936/45219585-07925000-b2c9-11e8-8e0b-8b15842c640f.jpg)
 
+
+MORPHOLOGICAL CHART
+
+SL.NO|FUNCTION|MEAN-1|MEAN-2|MEAN-3|MEAN-4|
+-----|--------|------|------|------|------|
+1|Movement|Plastic Wheels|Trackbelt Wheels|Rubber Wheels|********|
+2|Gripping|Rubber Grip|Steel Grip|Alloy Grip|Plastic Grip|
+3|Control|Bluetooth|WiFi|Joystick|********|
+
+
+FEASIBLE MEANS THROUGH WHICH WE CAN ACHIEVE THE TASK
+
+
+Design-1
+
+A PICK AND PLACE ROBOT with trackbelt wheels, Wifi controlled and Rubber Gripping. (For the rubber grip, box need not be fed by the user and wifi may consume more battery)
+
+
+Design-2
+
+A PICK AND PLACE ROBOT with Plastic wheels, Bluetooth controlled and Steel Gripping. (For the steel grip, box may have to be fed as it might not grip them. Bluetooth battery consumption is less) 
+
+Design-3
+
+A PICK AND PLACE ROBOT with Trackbelt wheels, Joystick controlled and Rubber Gripping.(Joystick control is user friendly)
+
+Design-4
+
+A PICK AND PLACE ROBOT with Plastic wheels, Wifi controlled and  Plastic Gripping.(Plastic grip might not be able to lift heavy loads)
 
 
 
