@@ -353,7 +353,7 @@ _**THE DC MOTORS –**_
 A DC Motor is a devise that converts electrical energy into mechanical energy. All the electro-mechanic movements that we see in our surroundings is mainly due to these DC Motors. These DC Motors have a great RPM which helps us to cotrol the arms and wheels of the robot. 
 The DC Motor does not have any sort of polarity (+/-) , If we reverse our connections then the motor movement direction will be changed.
 
-![](https://hackster.imgix.net/uploads/attachments/385213/img_8724_3I5XuP3Ico.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+![](https://hackster.imgix.net/uploads/attachments/385213/img_8724_3I5XuP3Ico.JPG?auto=compress%2Cformat&w=680&h=510&fit=max) [[32]](https://www.hackster.io/s_r-tronics/pick-and-place-app-control-robot-a8acb2)
 
  THE DC MOTOR FIG.19 [30]
 
@@ -672,6 +672,8 @@ _**INFORMATION AND IMAGES RETRIEVED FROM:**_
 
 
 [[31]](https://hackster.imgix.net/uploads/attachments/366734/pic_and_place_robot_bb_EjUNOqWCtA.jpg)(https://hackster.imgix.net/uploads/attachments/366734/pic_and_place_robot_bb_EjUNOqWCtA.jpg)
+
+[[32]](https://www.hackster.io/s_r-tronics/pick-and-place-app-control-robot-a8acb2)
 
 
 
