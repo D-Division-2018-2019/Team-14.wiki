@@ -11,8 +11,7 @@ _**Inputs and outputs of the system**_
 Inputs|Outputs|
 ------|-------|
 
-![screenshot 4](https://user-images.githubusercontent.com/42384936/45218637-eed46b00-b2c5-11e8-9cf5-682f0c3d2b70.png)
-
+![screenshot 8](https://user-images.githubusercontent.com/42384936/45221025-c8b2c900-b2cd-11e8-8d2a-1db42b88dd4c.png)
 
 
 
