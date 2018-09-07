@@ -673,7 +673,7 @@ _**INFORMATION AND IMAGES RETRIEVED FROM:**_
 
 [[31]](https://hackster.imgix.net/uploads/attachments/366734/pic_and_place_robot_bb_EjUNOqWCtA.jpg)(https://hackster.imgix.net/uploads/attachments/366734/pic_and_place_robot_bb_EjUNOqWCtA.jpg)
 
-[[32]](https://www.hackster.io/s_r-tronics/pick-and-place-app-control-robot-a8acb2)
+[[32]](https://www.hackster.io/s_r-tronics/pick-and-place-app-control-robot-a8acb2)(https://www.hackster.io/s_r-tronics/pick-and-place-app-control-robot-a8acb2)
 
 
 
