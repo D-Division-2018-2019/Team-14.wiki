@@ -262,7 +262,7 @@ In this project we will be using a Bluetooth module which will be connected to t
  So now, we must understand that we will be sending the commands through Bluetooth.         
 ![](https://hackster.imgix.net/uploads/attachments/385171/robot_AQiWqKs7wA.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
 
-                         THE ROBOT FIG.13 [24]
+                   THE ROBOT FIG.13 [24]
 
 
 _**Hardware –**_
@@ -271,7 +271,7 @@ This project will require some simple and easy assembly.
  At the end the assembly should look similar to this.
  ![]( https://hackster.imgix.net/uploads/attachments/385172/img_8669_lEpG1A6y1E.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
  
-                                ASSEMBLY FIG.14 [25] 
+                                   ASSEMBLY FIG.14 [25] 
 
 
 
@@ -279,7 +279,7 @@ The MOTOR SHIELD(Arduino UNO) will let us to communicate with our motors that wi
 
  ![]( https://hackster.imgix.net/uploads/attachments/385184/img_8686_NZxBjO5byc.JPG?auto=compress%2Cformat&w=680&h=510&fit=max) 
 
-                      MOTOR SHIELD FIG.15 [26]
+                 MOTOR SHIELD FIG.15 [26]
 
 
 
@@ -293,7 +293,7 @@ It helps us to integrate many components together and build the most advanced ar
 
 ![](https://hackster.imgix.net/uploads/attachments/385188/img_8740_69h28Zy3Jf.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
  
-                  ARDUINO UNO AND MOTOR SHIELD FIG.16 [27]
+              ARDUINO UNO AND MOTOR SHIELD FIG.16 [27]
 
 
 
