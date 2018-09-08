@@ -31,7 +31,7 @@ SMALL PICK AND PLACE ROBOTS are used used usually when the product to be lifted 
 
 ![](http://www.robotics-kejia.com/images/feature0.jpg)
 
-    SMALL PICK AND PLACE ROBOT FIG.4 [8]
+                       SMALL PICK AND PLACE ROBOT FIG.4 [8]
 
 
 **_SOME EXISTING SOLUTIONS - 4_**
