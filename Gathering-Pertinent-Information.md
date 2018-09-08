@@ -11,7 +11,7 @@ PICK AND PLACE ROBOT is widely used in many of the automobile industries. Due to
 
 ![](http://www.automotiveproductsfinder.com/Uploadimage/101899_2_500.gif) 
 
-                                 ROBOTS USED IN THE CAR INDSUTRIES FIG.2 [4]    
+                      ROBOTS USED IN THE CAR INDSUTRIES FIG.2 [4]    
 
 _**EXISTING SOLUTIONS - 2**_
 
