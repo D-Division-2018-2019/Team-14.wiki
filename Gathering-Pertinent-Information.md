@@ -31,7 +31,7 @@ SMALL PICK AND PLACE ROBOTS are used used usually when the product to be lifted 
 
 ![](http://www.robotics-kejia.com/images/feature0.jpg)
 
-                       SMALL PICK AND PLACE ROBOT FIG.4 [8]
+                           SMALL PICK AND PLACE ROBOT FIG.4 [8]
 
 
 **_SOME EXISTING SOLUTIONS - 4_**
@@ -144,7 +144,7 @@ Most of the DC Motors rely upon the forces produced by the magnetic field. Most 
 DC Motor can vary in size depending upon the application of the motor. Small DC Motors are used in toys, tools. etc.
 In the DC Motor, input is voltage and the output is torque.[[15]](https://www.electrical4u.com/dc-motor-or-direct-current-motor/) ![](https://www.elprocus.com/wp-content/uploads/2013/06/Geared-DC-Motors.jpg) 
 
-                                       DC MOTOR FIG.8 [16]
+                                              DC MOTOR FIG.8 [16]
 
 
 _**BT MODULE -**_
