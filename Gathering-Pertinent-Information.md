@@ -144,7 +144,7 @@ Most of the DC Motors rely upon the forces produced by the magnetic field. Most 
 DC Motor can vary in size depending upon the application of the motor. Small DC Motors are used in toys, tools. etc.
 In the DC Motor, input is voltage and the output is torque.[[15]](https://www.electrical4u.com/dc-motor-or-direct-current-motor/) ![](https://www.elprocus.com/wp-content/uploads/2013/06/Geared-DC-Motors.jpg) 
 
-                                              DC MOTOR FIG.8 [16]
+                                                      DC MOTOR FIG.8 [16]
 
 
 _**BT MODULE -**_
@@ -153,7 +153,7 @@ Bluetooth Module is a SPP(Serial Port Protocol) module.
 It is basically desgined for wirless communication. It has sensitivity of -80dBm, has a capcity of 4dBm transmission,it consumes low power and it has an antenne.
 This module is a fully qualified bluetooth V2.0+EDR. This devise is very small i.e, 12.7*27(in mm) [[17]](https://www.itead.cc/wiki/Serial_Port_Bluetooth_Module_(Master/Slave)_:_HC-05) ![](https://www.itead.cc/wiki/images/thumb/3/38/HC-05.jpg/400px-HC-05.jpg) 
 
-                                  BT MODULE FIG.9 [18]
+                                         BT MODULE FIG.9 [18]
 
 _**MOTOR DRIVER IC - **_
 
@@ -171,7 +171,7 @@ These Motor Drivers can be found in various applications -
 
 and many more. [[19]](http://www.oddwires.com/l293d-stepper-motor-controller-driver-ic/) ![](https://cdn1.bigcommerce.com/server800/a8995/products/206/images/445/L293D__14459.1342870965.500.500.jpg?c=2) 
 
-                                MOTOR DRIVER IC FIG.10 [20]
+                                      MOTOR DRIVER IC FIG.10 [20]
 
 
 
@@ -183,7 +183,7 @@ ex-microphone.[[21]](http://www.efxkits.com/blog/various-types-of-sensors-applic
 
 ![](http://www.efxkits.com/blog/wp-content/uploads/2017/06/Different-Types-of-Sensors-and-Their-Applications-300x188.jpg)
 
-                                   SENSORS AND ACTUATORS FIG.11 [22]
+                          SENSORS AND ACTUATORS FIG.11 [22]
 
 
 
@@ -262,7 +262,7 @@ In this project we will be using a Bluetooth module which will be connected to t
  So now, we must understand that we will be sending the commands through Bluetooth.         
 ![](https://hackster.imgix.net/uploads/attachments/385171/robot_AQiWqKs7wA.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
 
-                                    THE ROBOT FIG.13 [24]
+                         THE ROBOT FIG.13 [24]
 
 
 _**Hardware –**_
@@ -279,7 +279,7 @@ The MOTOR SHIELD(Arduino UNO) will let us to communicate with our motors that wi
 
  ![]( https://hackster.imgix.net/uploads/attachments/385184/img_8686_NZxBjO5byc.JPG?auto=compress%2Cformat&w=680&h=510&fit=max) 
 
-                               MOTOR SHIELD FIG.15 [26]
+                      MOTOR SHIELD FIG.15 [26]
 
 
 
@@ -293,7 +293,7 @@ It helps us to integrate many components together and build the most advanced ar
 
 ![](https://hackster.imgix.net/uploads/attachments/385188/img_8740_69h28Zy3Jf.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
  
-                       ARDUINO UNO AND MOTOR SHIELD FIG.16 [27]
+                  ARDUINO UNO AND MOTOR SHIELD FIG.16 [27]
 
 
 
@@ -309,7 +309,7 @@ A Bluetooth Module is usually a hardware devise that help us to communicate wire
 
 ![](https://hackster.imgix.net/uploads/attachments/385191/img_8737_8Vlq20aAIe.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
 
-                        THE BLUETOOTH MODULE FIG.17 [28]
+                THE BLUETOOTH MODULE FIG.17 [28]
 
 The Bluetooth Module has a total of 6 pins but, we will be using only 4 pins (RX-TX-GND-+5)
 
@@ -329,7 +329,7 @@ NOW WHAT WE DO IS  -
 
 ![](https://hackster.imgix.net/uploads/attachments/385194/img_8747_ANTlhC0qbX.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
 
-                        CONNECTIONS FIG.18 [29]
+                 CONNECTIONS FIG.18 [29]
 
 _**SENDING AND RECEIVING –**_
 
