@@ -5,7 +5,7 @@ _A PICK AND PLACE ROBOT_ is a machine/devise that helps us to pick up objects an
 ![PICK AND PLACE ROBOT FIG - 1](https://siemensplm.i.lithium.com/t5/image/serverpage/image-id/44436i80B38DFA3ABAE8DD/image-size/large?v=1.0&px=999) [](https://siemensplm.i.lithium.com/t5/image/serverpage/image-id/44436i80B38DFA3ABAE8DD/image-size/large?v=1.0&px=999)<br>
                                            
 
-               PICK AND PLACE ROBOT [1]
+                          PICK AND PLACE ROBOT [1]
 
 **_EXISTING SOLUTIONS - 1_**
 
