@@ -18,7 +18,8 @@ Instructions|Performs accordingly|
 
 
 
-![screenshot 9](https://user-images.githubusercontent.com/42384936/45233891-cd897400-b2f1-11e8-8529-c1668b223d38.png)
+![screenshot 12](https://user-images.githubusercontent.com/42384936/45256956-b0b97300-b3bb-11e8-8cd2-849101b397f1.png)
+
 
 
 
@@ -63,7 +64,7 @@ Give desired command|Accept the command|
 
 _**GLASS Box**_
 
-![img_20180907_180513](https://user-images.githubusercontent.com/42384936/45219585-07925000-b2c9-11e8-8e0b-8b15842c640f.jpg)
+![screenshot 11](https://user-images.githubusercontent.com/42384936/45256984-f8d89580-b3bb-11e8-908f-b168f51b2e27.png)
 
 
 MORPHOLOGICAL CHART
