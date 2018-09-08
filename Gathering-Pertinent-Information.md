@@ -293,7 +293,7 @@ It helps us to integrate many components together and build the most advanced ar
 
 ![](https://hackster.imgix.net/uploads/attachments/385188/img_8740_69h28Zy3Jf.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
  
-              ARDUINO UNO AND MOTOR SHIELD FIG.16 [27]
+       ARDUINO UNO AND MOTOR SHIELD FIG.16 [27]
 
 
 
@@ -309,7 +309,7 @@ A Bluetooth Module is usually a hardware devise that help us to communicate wire
 
 ![](https://hackster.imgix.net/uploads/attachments/385191/img_8737_8Vlq20aAIe.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
 
-                THE BLUETOOTH MODULE FIG.17 [28]
+        THE BLUETOOTH MODULE FIG.17 [28]
 
 The Bluetooth Module has a total of 6 pins but, we will be using only 4 pins (RX-TX-GND-+5)
 
