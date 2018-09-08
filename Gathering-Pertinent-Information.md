@@ -3,7 +3,7 @@
 _A PICK AND PLACE ROBOT_ is a machine/devise that helps us to pick up objects and place it where ever it is required to be placed. It reduces human labor and increases the work efficiency. The work assigned happens at a faster rate hence wasting of time is minimum. This robot is has various application in the production/manufacturing industry. It is mainly used for wrapping, packing, lifting lighter objects like a small boxes to heavy items like cars, steel. etc. Now a days it is being used even in the medical fields. In this era of automation such kind of robots have gained a great significance as the technology is shooting to the sky. [[1]](https://www.universal-robots.com/applications/pick-and-place/) 
 
 ![PICK AND PLACE ROBOT FIG - 1](https://siemensplm.i.lithium.com/t5/image/serverpage/image-id/44436i80B38DFA3ABAE8DD/image-size/large?v=1.0&px=999) [](https://siemensplm.i.lithium.com/t5/image/serverpage/image-id/44436i80B38DFA3ABAE8DD/image-size/large?v=1.0&px=999)<br>
-   PICK AND PLACE ROBOT FIG.1 [2]
+                                PICK AND PLACE ROBOT FIG.1 [2]
 
 **_EXISTING SOLUTIONS - 1_**
 
@@ -11,7 +11,7 @@ PICK AND PLACE ROBOT is widely used in many of the automobile industries. Due to
 
 ![](http://www.automotiveproductsfinder.com/Uploadimage/101899_2_500.gif) 
 
-                         ROBOTS USED IN THE CAR INDSUTRIES FIG.2 [4]    
+                                  ROBOTS USED IN THE CAR INDSUTRIES FIG.2 [4]    
 
 _**EXISTING SOLUTIONS - 2**_
 
@@ -21,7 +21,7 @@ This is a PICK AND PLACE ROBOT which is controlled by our smartphone through BLU
 
 ![](https://hackster.imgix.net/uploads/attachments/216831/cP9TR9VhuseHLPfpevQo.JPG?auto=compress%2Cformat&w=900&h=675&fit=min)
 
-       BLUETOOTH CONTROLLED ROBOT FIG.3 [6]
+                               BLUETOOTH CONTROLLED ROBOT FIG.3 [6]
 
 
 _**SOME EXISTING SOLUTIONS - 3**_
