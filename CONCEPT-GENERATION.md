@@ -71,9 +71,11 @@ MORPHOLOGICAL CHART
 
 SL.NO|FUNCTION|MEAN-1|MEAN-2|MEAN-3|MEAN-4|
 -----|--------|------|------|------|------|
-1|Movement|Plastic Wheels|Trackbelt Wheels|Rubber Wheels|********|
-2|Gripping|Rubber Grip|Steel Grip|Alloy Grip|Plastic Grip|
-3|Control|Bluetooth|WiFi|Joystick|********|
+1|Movement|Wheels|Crawling|Walking|Flight|
+2|Gripping|Magnetic|Hook|Pivoting and Sliding|*******|
+3|Control|Bluetooth|WiFi|Wired|Radio Frequency|
+4|Sensing|Vision Sensing|Ultrasonic Sensor|Touch Sensor|******|
+5|
 
 
 FEASIBLE MEANS THROUGH WHICH WE CAN ACHIEVE THE TASK
