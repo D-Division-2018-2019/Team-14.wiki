@@ -71,8 +71,7 @@ MORPHOLOGICAL CHART
 
 
 
-![screenshot 13](https://user-images.githubusercontent.com/42384936/45315669-9a91eb00-b552-11e8-8b47-fd78253a3aff.png)
-
+![screenshot 14](https://user-images.githubusercontent.com/42384936/45315790-e6449480-b552-11e8-87d8-ed2f5f461f43.png)
 
 
 
