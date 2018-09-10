@@ -71,6 +71,11 @@ MORPHOLOGICAL CHART
 
 
 
+![screenshot 13](https://user-images.githubusercontent.com/42384936/45315669-9a91eb00-b552-11e8-8b47-fd78253a3aff.png)
+
+
+
+
 
 
 FEASIBLE MEANS THROUGH WHICH WE CAN ACHIEVE THE TASK
