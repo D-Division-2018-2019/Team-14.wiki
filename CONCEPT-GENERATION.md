@@ -108,6 +108,10 @@ _**Design-3**_
 
 ![img-20180910-wa0027](https://user-images.githubusercontent.com/42384936/45348893-8212e680-b5cd-11e8-8d67-fcfd944c749f.jpg)
 
+
+The flying pick and place uses propeller for its movement. It uses slider crank mechanismm with spue gear for holiding objects.It is controlled using Bluetooth .Sensing is through touch
+sensor .The power supply is through battery.
+
 _**Design-4**_
 
 
