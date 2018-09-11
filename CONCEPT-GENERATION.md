@@ -83,30 +83,31 @@ FEASIBLE MEANS THROUGH WHICH WE CAN ACHIEVE THE TASK
 _**Design-1**_
 
 
+![img_20180911_135816](https://user-images.githubusercontent.com/42384936/45348813-3fe9a500-b5cd-11e8-9022-2050f3d33d27.jpg)
 
 
 
 
-A PICK AND PLACE ROBOT with trackbelt wheels, Wifi controlled and Rubber Gripping. (For the rubber grip, box need not be fed by the user and wifi may consume more battery)
+
+
 
 
 _**Design-2**_
 
+![img-20180910-wa0024](https://user-images.githubusercontent.com/42384936/45348860-660f4500-b5cd-11e8-9673-839a85a442d4.jpg)
 
 
-
-A PICK AND PLACE ROBOT with Plastic wheels, Bluetooth controlled and Steel Gripping. (For the steel grip, box may have to be fed as it might not grip them. Bluetooth battery consumption is less) 
 
 _**Design-3**_
 
 
-
-A PICK AND PLACE ROBOT with Trackbelt wheels, Joystick controlled and Rubber Gripping.(Joystick control is user friendly)
+![img-20180910-wa0027](https://user-images.githubusercontent.com/42384936/45348893-8212e680-b5cd-11e8-8d67-fcfd944c749f.jpg)
 
 _**Design-4**_
 
 
-A PICK AND PLACE ROBOT with Plastic wheels, Wifi controlled and  Plastic Gripping.(Plastic grip might not be able to lift heavy loads)
+
+![img-20180910-wa0027](https://user-images.githubusercontent.com/42384936/45348893-8212e680-b5cd-11e8-8d67-fcfd944c749f.jpg)
 
 
 
