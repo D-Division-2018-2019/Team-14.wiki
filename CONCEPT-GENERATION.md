@@ -86,6 +86,12 @@ _**Design-1**_
 ![img_20180911_135816](https://user-images.githubusercontent.com/42384936/45348813-3fe9a500-b5cd-11e8-9022-2050f3d33d27.jpg)
 
 
+a)uses wheels for movement
+b)power source used is battery
+c)controled through wifi system
+d)usesd electro magnetic hook to pick object
+
+
 
 
 
