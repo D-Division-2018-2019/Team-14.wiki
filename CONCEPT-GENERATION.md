@@ -98,6 +98,11 @@ _**Design-2**_
 
 
 
+
+Movement is through crawling, Object is lifted with help of hook, Controlled through radio frequency, It consist of vision sensor to detect objects, Bending of the arm is done with the help of hydraulics and the power is supplied through solar.
+
+
+
 _**Design-3**_
 
 
