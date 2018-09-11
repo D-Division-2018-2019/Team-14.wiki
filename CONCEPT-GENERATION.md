@@ -124,3 +124,9 @@ _**Design-4**_
 
 
 ![img-20180910-wa0030](https://user-images.githubusercontent.com/42384936/45349002-c8684580-b5cd-11e8-95b2-19ac4c9b6858.jpg)
+
+
+a.The movement mechanism used here is using robotic legs
+b.the holding mechanism is with the help of clip gripper
+c. controling comand is given using wired controled
+d.power sorce used here are solor panels
