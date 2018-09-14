@@ -108,6 +108,20 @@ _**Design-2**_
 
 ![img_20180914_204658](https://user-images.githubusercontent.com/42384936/45559367-ed73e700-b85f-11e8-8a8a-411acb90102f.jpg)
 
+
+
+a)It has touch sensor
+
+
+b)It has linear movement.
+
+c)It uses pivote and sliding mechanism.
+
+d) Is controlled using remote.
+
+e)power supply is through battery.
+
+
 _**Design-3**_
 
 
@@ -115,6 +129,14 @@ _**Design-3**_
 
 ![img_20180914_204705](https://user-images.githubusercontent.com/42384936/45559519-4e9bba80-b860-11e8-80ac-ce4b416f5c0c.jpg)
 
+
+a)Uses servo motor for its movement.
+
+b)Controlled using  WiFi Arduino .
+
+c)Has conveyor belt .
+
+d)Hyraulic arm movement.
 
 
 
@@ -124,6 +146,18 @@ _**Design-4**_
 
 
 ![img_20180914_204716](https://user-images.githubusercontent.com/42384936/45559573-75f28780-b860-11e8-926e-259ee934c93d.jpg)
+
+
+
+
+a)It has additional tray to store the boxes .
+
+
+b)It is controlled through bluetooth module.
+
+c)It has 4 axis .
+
+
 
 
 
