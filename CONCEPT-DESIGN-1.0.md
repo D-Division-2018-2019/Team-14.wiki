@@ -87,8 +87,11 @@ _**Design-1**_
 
 
 a)uses wheels for movement
+
 b)power source used is battery
+
 c)controled through wifi system
+
 d)usesd electro magnetic hook to pick object
 
 
@@ -100,33 +103,28 @@ d)usesd electro magnetic hook to pick object
 
 _**Design-2**_
 
-![img-20180910-wa0024](https://user-images.githubusercontent.com/42384936/45348860-660f4500-b5cd-11e8-9673-839a85a442d4.jpg)
 
 
 
-
-Movement is through crawling, Object is lifted with help of hook, Controlled through radio frequency, It consist of vision sensor to detect objects, Bending of the arm is done with the help of hydraulics and the power is supplied through solar.
-
-
+![img_20180914_204658](https://user-images.githubusercontent.com/42384936/45559367-ed73e700-b85f-11e8-8a8a-411acb90102f.jpg)
 
 _**Design-3**_
 
 
-![img-20180910-wa0027](https://user-images.githubusercontent.com/42384936/45348893-8212e680-b5cd-11e8-8d67-fcfd944c749f.jpg)
 
 
-The flying pick and place uses propeller for its movement. It uses slider crank mechanismm with spue gear for holiding objects.It is controlled using Bluetooth .Sensing is through touch
-sensor .The power supply is through battery.
+![img_20180914_204705](https://user-images.githubusercontent.com/42384936/45559519-4e9bba80-b860-11e8-80ac-ce4b416f5c0c.jpg)
+
+
+
 
 _**Design-4**_
 
 
 
 
-![img-20180910-wa0030](https://user-images.githubusercontent.com/42384936/45349002-c8684580-b5cd-11e8-95b2-19ac4c9b6858.jpg)
+![img_20180914_204716](https://user-images.githubusercontent.com/42384936/45559573-75f28780-b860-11e8-926e-259ee934c93d.jpg)
 
 
-a.The movement mechanism used here is using robotic legs
-b.the holding mechanism is with the help of clip gripper
-c. controling comand is given using wired controled
-d.power sorce used here are solor panels
+
+
