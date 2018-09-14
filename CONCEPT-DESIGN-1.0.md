@@ -64,7 +64,9 @@ Give desired command|Accept the command|
 
 _**GLASS Box**_
 
-![screenshot 11](https://user-images.githubusercontent.com/42384936/45256984-f8d89580-b3bb-11e8-908f-b168f51b2e27.png)
+
+
+![screenshot 15](https://user-images.githubusercontent.com/42384936/45560804-c0293800-b863-11e8-9f58-ecb4806696d8.png)
 
 
 MORPHOLOGICAL CHART
