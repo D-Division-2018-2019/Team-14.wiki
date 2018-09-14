@@ -42,6 +42,14 @@ From the PUGH CHART -
 Design-3 is the most feasible and better concept to be selected.
 
 
+JUSTIFICATION - 
+
+
+
+
+
+
+
 _**CLUSTERING**_
 
 
