@@ -35,3 +35,11 @@ WEIGHT OF ROBOT|
 +SCORE|
 -SCORE|
 TOTAL SCORE|
+
+
+
+_**CLUSTERING**_
+
+
+
+![screenshot 17](https://user-images.githubusercontent.com/42384936/45561189-c23fc680-b864-11e8-9f04-0028a993e9db.png)
