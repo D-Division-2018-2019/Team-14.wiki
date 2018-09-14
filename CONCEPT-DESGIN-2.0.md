@@ -27,15 +27,19 @@ PUGH CHART -
 
 OBJECTIVE|DESIGN-1|DESIGN-2|DESIGN-3|DESIGN-4|
 ---------|--------|--------|--------|--------|
-WIRELESS|
-PORTABILITY|
-USER FRIENDLY|
-DIMENSION OF ROBOT|
-WEIGHT OF ROBOT|
-+SCORE|
--SCORE|
-TOTAL SCORE|
+WIRELESS|  0       | 0       |0|    DATUM       |
+PORTABILITY|  +    |  +      |++|    DATUM       |
+USER FRIENDLY| +   |  +      |+|    DATUM       |
+DIMENSION OF ROBOT|- |  -    |+|    DATUM       |
+WEIGHT OF ROBOT|-  |   -     |-|    DATUM       |
++SCORE|    14      |  14      |27|0 |
+-SCORE|    -8      |  -8      |-3|0 |             
+TOTAL SCORE|+6|    +6          |24|0 |
 
+
+From the PUGH CHART - 
+
+Design-3 is the most feasible and better concept to be selected.
 
 
 _**CLUSTERING**_
