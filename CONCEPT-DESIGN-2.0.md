@@ -62,8 +62,3 @@ DESIGN-3|JUSTIFICATION|
 
 
 
-_**CLUSTERING**_
-
-
-
-![screenshot 19](https://user-images.githubusercontent.com/42384936/45581975-78d39380-b8c5-11e8-9c06-3ded8916e369.png)
