@@ -50,11 +50,11 @@ POWER SUPPLY UNIT TO MOVING  UNIT(SPATIAL ARRANGEMENT) - power supply unit is pl
 ### JUSTIFICATION
 
 
-CONTROLLING UNIT TO POWER SUPPLY UNIT(DATA)-
+CONTROLLING UNIT TO POWER SUPPLY UNIT(DATA)-Data is received by the sensor which is connected to the power source. It will guide the robot through the control unit.
 
-CONTROLLING UNIT TO MOVING UNIT(DATA)-
+CONTROLLING UNIT TO MOVING UNIT(DATA)-When the data is given the parts involved in motion gets activated.
 
-CONTROLLING UNIT TO POWER SUPPLY UNIT(ENERGY)-
+CONTROLLING UNIT TO POWER SUPPLY UNIT(ENERGY)-Without the energy we cannot activate control unit(Sensor).
 
 
 
@@ -71,7 +71,7 @@ CONTROLLING UNIT TO POWER SUPPLY UNIT(ENERGY)-
 
 ### JUSTIFICATION
 
-MOVING UNIT TO POWER SUPPLY UNIT(DATA)-
+MOVING UNIT TO POWER SUPPLY UNIT(DATA)-the moving unit mo
 
 MOVING  UNIT TO CONTROLLING UNIT(DATA)-
 
