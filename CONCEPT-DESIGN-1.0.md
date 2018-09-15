@@ -90,13 +90,14 @@ _**Design-1**_
 ![img_20180911_135816](https://user-images.githubusercontent.com/42384936/45348813-3fe9a500-b5cd-11e8-9022-2050f3d33d27.jpg)
 
 
-a)uses wheels for movement
+1. Uses wheels for it`s movement.
 
-b)power source used is battery
+2. The chassis is made of heavy material.
 
-c)controled through wifi system
+3. Uses magnet to attract the boxes and pick them.
 
-d)usesd electro magnetic hook to pick object
+4. Battery is it`s power source.
+
 
 
 
@@ -112,18 +113,16 @@ _**Design-2**_
 
 ![img_20180914_204658](https://user-images.githubusercontent.com/42384936/45559367-ed73e700-b85f-11e8-8a8a-411acb90102f.jpg)
 
+1. Movement is through wheels.
+
+2. It follows the pre defined path.
+
+3. Bluetooth Controlled.
+
+4. Hook and Pulley mechanism is used to pick objects.
 
 
-a)It has touch sensor
 
-
-b)It has linear movement.
-
-c)It uses pivote and sliding mechanism.
-
-d) Is controlled using remote.
-
-e)power supply is through battery.
 
 
 _**Design-3**_
@@ -134,13 +133,13 @@ _**Design-3**_
 ![img_20180914_204705](https://user-images.githubusercontent.com/42384936/45559519-4e9bba80-b860-11e8-80ac-ce4b416f5c0c.jpg)
 
 
-a)Uses servo motor for its movement.
+1. Has a conveyor belt wheel for movement.
 
-b)Controlled using  WiFi Arduino .
+2. Has servo motor to select the angle and pick the box.
 
-c)Has conveyor belt .
+3. Uses and end effector to grip the box.
 
-d)Hyraulic arm movement.
+4. WiFi controlled.
 
 
 
@@ -154,12 +153,13 @@ _**Design-4**_
 
 
 
-a)It has additional tray to store the boxes .
+1. Wheels for the movement.
 
+2. Bluetooth controlled.
 
-b)It is controlled through bluetooth module.
+3. Has an additional tray to store the boxes.
 
-c)It has 4 axis .
+4. Has a pnuematic gripper arm.
 
 
 
