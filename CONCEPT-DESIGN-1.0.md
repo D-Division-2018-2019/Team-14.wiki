@@ -117,7 +117,7 @@ _**Design-2**_
 
 2. It follows the pre defined path.
 
-3. Bluetooth Controlled.
+3. Wired Controlling.
 
 4. Hook and Pulley mechanism is used to pick objects.
 
