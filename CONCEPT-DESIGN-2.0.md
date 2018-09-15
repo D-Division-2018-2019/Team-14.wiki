@@ -51,7 +51,7 @@ DESIGN-1|JUSTIFICATION|
 
 DESIGN-2|JUSTIFICATION|
 --------|-------------|
---|It's controlled using wired remote therefore the length of the wire will be a constraint to the user.It is portable because it is very compact in size compared with the datum. As it is not wireless and uses pivoting and swinging mechanism the user might not be able to use the robot effectively and it is very difficult to lay a pre defined path to a robot.|
+--|It's controlled using wired remote therefore the length of the wire will be a constraint to the user.It is portable because it is very compact in size compared with the datum. As it is not wireless and uses hook and pulley mechanism as it might not be accurate and the user might not be able to use the robot effectively and it is very difficult to lay a pre defined path to a robot.|
 
 DESIGN-3|JUSTIFICATION|
 --------|-------------|
