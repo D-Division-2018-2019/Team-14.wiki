@@ -13,7 +13,7 @@ _**CLUSTERING**_
 
 2.Controlling unit
 
-3.Moving unit 
+3.Moving unit (Arm  movement)
 
 
 ### 1) POWER SUPPLY UNIT
