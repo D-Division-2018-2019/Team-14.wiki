@@ -73,8 +73,7 @@ _**GLASS Box**_
 MORPHOLOGICAL CHART
 
 
-
-![screenshot 14](https://user-images.githubusercontent.com/42384936/45315790-e6449480-b552-11e8-87d8-ed2f5f461f43.png)
+![screenshot 21](https://user-images.githubusercontent.com/42384936/45924291-41df2c80-bf1a-11e8-8362-f5415b9580f1.png)
 
 
 
@@ -86,39 +85,16 @@ FEASIBLE MEANS THROUGH WHICH WE CAN ACHIEVE THE TASK
 _**Design-1**_
 
 
-![img_20180911_135816](https://user-images.githubusercontent.com/42384936/45348813-3fe9a500-b5cd-11e8-9022-2050f3d33d27.jpg)
 
 
-1. Uses wheels for it`s movement.
-
-2. The chassis is made of heavy material.
-
-3. Uses magnet to attract the boxes and pick them.
-
-4. Battery is it`s power source.
-
-
-
-
-
-
+![1](https://user-images.githubusercontent.com/42384936/45924347-81f2df00-bf1b-11e8-89c8-be2a3767c3ae.jpg)
 
 
 
 _**Design-2**_
 
 
-
-
-![img_20180914_204658](https://user-images.githubusercontent.com/42384936/45559367-ed73e700-b85f-11e8-8a8a-411acb90102f.jpg)
-
-1. Movement is through wheels.
-
-2. It follows the pre defined path.
-
-3. Wired Controlling.
-
-4. Hook and Pulley mechanism is used to pick objects.
+![3](https://user-images.githubusercontent.com/42384936/45924353-a2bb3480-bf1b-11e8-9eae-f21b98c690bb.jpg)
 
 
 
@@ -126,39 +102,13 @@ _**Design-2**_
 
 _**Design-3**_
 
-
-
-
-![img_20180914_204705](https://user-images.githubusercontent.com/42384936/45559519-4e9bba80-b860-11e8-80ac-ce4b416f5c0c.jpg)
-
-
-1. Has a conveyor belt wheel for movement.
-
-2. Has servo motor to select the angle and pick the box.
-
-3. Uses and end effector to grip the box.
-
-4. WiFi controlled.
-
+![2](https://user-images.githubusercontent.com/42384936/45924355-b49cd780-bf1b-11e8-8040-cccbe7d25f67.jpg)
 
 
 _**Design-4**_
 
 
 
-
-![img_20180914_204716](https://user-images.githubusercontent.com/42384936/45559573-75f28780-b860-11e8-926e-259ee934c93d.jpg)
-
-
-
-
-1. Wheels for the movement.
-
-2. Bluetooth controlled.
-
-3. Has an additional tray to store the boxes.
-
-4. Has a pnuematic gripper arm.
 
 
 
