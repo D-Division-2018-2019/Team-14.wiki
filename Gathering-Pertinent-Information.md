@@ -119,7 +119,7 @@ https://www.briandorey.com/post/diy-pick-and-place-v2-project-complete
 SL.no|Components or Parts used|Mechanism/working principle Identified|Links|
 -----|------------------------|--------------------------------------|-----|
 1.|Controller|It manages,directs,controlles the different parts of the machine|(https://docs.oracle.com/javase/8/docs/api/java/util/stream/Collectors.html)|             
-2.|Wheel|helps in the movement of the robot              |https://www.tirerack.com/content/tirerack/desktop/en/packages.html|
+2.|conveyor Belt| conveyor belts are designed to move products from one point to another or through a chain of assembly.         |https://www.hunker.com/12455962/what-are-the-functions-of-the-conveyor-belt|
 3.|End effector|As it is attached to the end arm which interacts with the environment               |https://whatis.techtarget.com/definition/end-effecto|
 4.|Actuators|It is  motor which moves or controlles the system |https://www.thomasnet.com/articles/pumps-valves-accessories/types-of-actuators|
 5.|Sensors|Estimates the robot's condition|https://www.engineersgarage.com/articles/sensors|
@@ -614,7 +614,7 @@ _**INFORMATION AND IMAGES RETRIEVED FROM:**_
 
  [[1]](https://www.universal-robots.com/applications/pick-and-place/) (https://www.universal-robots.com/applications/pick-and-place/) 
 
-[[2]](https://siemensplm.i.lithium.com/t5/image/serverpage/image-id/44436i80B38DFA3ABAE8DD/image-size/large?v=1.0&px=999)(https://siemensplm.i.lithium.com/t5/image/serverpage/image-id/44436i80B38DFA3ABAE8DD/image-size/large?v=1.0&px=999)
+[[2]]https://www.hunker.com/12455962/what-are-the-functions-of-the-conveyor-belt
 
 [[3]](https://www.youtube.com/watch?v=J_8OnDsQVZE)(https://www.youtube.com/watch?v=J_8OnDsQVZE)
 
