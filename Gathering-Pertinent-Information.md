@@ -594,9 +594,9 @@ Sl.no|Name of the component|MRP|Online price|
 3.|  CHASSIS                       |350    |    200        |
 4.|   BATTERY                      | 300   |  180          |
 5.|       SENSORS                  |  500  |  300          |
-6.|    WHEELS                     | 200   |    180        |
+6.|    Conveyor Belt                   | 200   |    180        |
 7.|    ACUATORS                     | -   |     -       |
-8.|     MOTOR DRIVER IC                    | 200   |  156          |
+8.|     MOTOR DRIVER IC                    | 130/meter  |  179/meter        |
 9.| LED                        |  50  | 23           |
 10.|           WIRES           |380    | 200           |
 ---|    TOTAL               | 2809   |  1829          |
