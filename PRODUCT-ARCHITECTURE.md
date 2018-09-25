@@ -64,17 +64,20 @@ CONTROLLING UNIT TO POWER SUPPLY UNIT(ENERGY)-Without the energy we cannot activ
 |MOVING UNIT||POWER SUPPLY|CONTROLLING UNIT|
 |-----------|-|-----------|----------------|
 ||MATERAIAL|0|0|
-||DATA|1|1|
+||DATA|0|1|
 ||ENERGY|1|0|
 |SPATIAL ARRANGEMENT|0|0|
 
 
 ### JUSTIFICATION
 
-MOVING UNIT TO POWER SUPPLY UNIT(DATA)-the moving unit mo
+MOVING  UNIT TO CONTROLLING UNIT(DATA)-When the data is given the parts involved in motion gets activated.
 
-MOVING  UNIT TO CONTROLLING UNIT(DATA)-
 
-MOVING UNIT TO POWER SUPPLY UNIT(ENERGY)-
+MOVING UNIT TO POWER SUPPLY UNIT(ENERGY)-power supply unit is placed in the moving unit.
+
+
+
+
 
 
