@@ -16,30 +16,29 @@ WEIGHTAGE TABLE -
 
 SL.NO| OBJECTIVE | WEIGHTAGE|
 -----|-----------|----------|
-1|Wireless control|9|
-2|Portability|8|
-3|User friendly|6|
-4|Dimension of the robot|5|
-5|Weight of the robot|3|
+1|Safety|9|
+2|Portability|6|
+3|User friendly|8|
+4|Cost|5|
+
 
 
 PUGH CHART - 
 
 OBJECTIVE|DESIGN-1|DESIGN-2|DESIGN-3|DESIGN-4|
 ---------|--------|--------|--------|--------|
-WIRELESS|  0       | -       |0|    DATUM       |
-PORTABILITY|  -   |  +      |++|    DATUM       |
-USER FRIENDLY| +   |  -     |+|    DATUM       |
-DIMENSION OF ROBOT|- |  -    |+|    DATUM       |
-WEIGHT OF ROBOT|-  |   -     |-|    DATUM       |
-+SCORE|    6      |  8      |27|0 |
--SCORE|    -10      |  -23     |-3|0 |             
-TOTAL SCORE|-4|    -15          |24|0 |
+Safety|+|DATUM|0|+
+PORTABILITY| +|DATUM|+|+|
+USER FRIENDLY|  +|DATUM|-|--|
+Cost|+|DATUM|--|++|
++SCORE|    |DATUM|18|16| 
+-SCORE|    28|  DATUM    |6|25|            
+TOTAL SCORE|28|DATUM  |-12|9|
 
 
 From the PUGH CHART - 
 
-Design-3 is the most feasible and better concept to be selected.
+Design-1 is the most feasible and better concept to be selected.
 
 
 JUSTIFICATION - 
@@ -47,18 +46,17 @@ JUSTIFICATION -
 
 DESIGN-1|JUSTIFICATION|
 --------|-------------|
---|In terms of controlling there isn`t much difference, Portability increases as the size is compact comapred with datum. Since it`s controlled with Wifi module it becomes a little user friendly. Dimension and weight of the bot is increased beacause it is quite heavy and it has to support the arm which is above the chassis.|
+--|In this design we are using RC controller as we are operating the robot with some distance.It is easy to use.There is no much difficulty in moving the machine can be dismantled and moved.The parts which we use can be available easily and they don’t cost much.|
 
-DESIGN-2|JUSTIFICATION|
---------|-------------|
---|It's controlled using wired remote therefore the length of the wire will be a constraint to the user.It is portable because it is very compact in size compared with the datum. As it is not wireless and uses hook and pulley mechanism as it might not be accurate and the user might not be able to use the robot effectively and it is very difficult to lay a pre defined path to a robot.|
 
 DESIGN-3|JUSTIFICATION|
 --------|-------------|
---|Again the controlling is through Wifi module so it directly becomes user friendly.As it has got servo motors in them we can also decide the angle and the user can heavily rely on this robot.It is portable as it is does  not have any big arm. It is light and the dimension is very convenient.|
+--|It is not as safe as the first design as here we use the wired controller system here  and here we need to stay near to the robot. It is bit difficult to use as we are using the forklift system here and all objects cant be lifted using forklift system.There is no much difficulty in moving the machine can be dismantle and moved.
 
 
-
+DESIGN-4|JUSTIFICATION|
+--------|-------------|
+--|In this design we are using RC controller as we are operating the robot with some distance. It is bit difficult to use as we are using the pully system here which should recognise the boxes ,should be move up and down .It is hard to be moved.The parts which we use can be available easily and they don’t cost much.There is no much difficulty in moving the machine can be dismantle and moved.|
 
 
 
