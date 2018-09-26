@@ -99,6 +99,8 @@ _**Design-2**_
 
 ![3](https://user-images.githubusercontent.com/42384936/45924353-a2bb3480-bf1b-11e8-9eae-f21b98c690bb.jpg)
 
+In this design we make use of a fork to lift the object from the conveyor belt and place it where ever required.
+
 
 
 
