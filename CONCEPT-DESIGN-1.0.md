@@ -90,6 +90,9 @@ _**Design-1**_
 ![1](https://user-images.githubusercontent.com/42384936/45924347-81f2df00-bf1b-11e8-89c8-be2a3767c3ae.jpg)
 
 
+This design consists of Hydraulic Mechanism which will control the up and down movement of the arm. It has an end effector attached to it to grip the boxes from the conveyor belt.
+
+
 
 _**Design-2**_
 
