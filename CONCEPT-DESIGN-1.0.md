@@ -90,7 +90,7 @@ _**Design-1**_
 ![1](https://user-images.githubusercontent.com/42384936/45924347-81f2df00-bf1b-11e8-89c8-be2a3767c3ae.jpg)
 
 
-This design consists of Hydraulic Mechanism which will control the up and down movement of the arm. It has an end effector attached to it to grip the boxes from the conveyor belt.
+This design consists of Hydraulic Mechanism which will control the up and down movement of the arm. It has an end effector attached to it to grip the boxes from the conveyor belt. Most of the arm movements are controlled by the DC Motors. It is Wifi controlled.
 
 
 
@@ -99,7 +99,7 @@ _**Design-2**_
 
 ![3](https://user-images.githubusercontent.com/42384936/45924353-a2bb3480-bf1b-11e8-9eae-f21b98c690bb.jpg)
 
-In this design we make use of a fork to lift the object from the conveyor belt and place it where ever required.
+In this design we make use of a fork to lift the object from the conveyor belt and place it where ever required. The fork is clipped to the piller which can slide vertically up and down to pick or place the object respectively. BlueTooth controlled.
 
 
 
@@ -108,6 +108,8 @@ In this design we make use of a fork to lift the object from the conveyor belt a
 _**Design-3**_
 
 ![2](https://user-images.githubusercontent.com/42384936/45924355-b49cd780-bf1b-11e8-8040-cccbe7d25f67.jpg)
+
+Here we make use of the slider mechanism. Here we don`t use any arm, instead we make use of pulley attached with and end effector to grip the box and lift it. The pulley is attached to the frame as shown in the figure. Bluetooth Controlled.
 
 
 _**Design-4**_
