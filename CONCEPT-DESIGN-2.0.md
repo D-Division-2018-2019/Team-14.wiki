@@ -46,17 +46,17 @@ JUSTIFICATION -
 
 DESIGN-1|JUSTIFICATION|
 --------|-------------|
---|In this design we are using RC controller as we are operating the robot with some distance.It is easy to use.There is no much difficulty in moving the machine can be dismantled and moved.The parts which we use can be available easily and they don’t cost much.|
+--|In this design we are using Wifi Module and we are operating the robot with some distance.It is easy to use as the interface is user friendly.There is no much difficulty in moving the machine can be dismantled and moved.The parts which we use can be available easily and they don’t cost much.|
 
 
 DESIGN-3|JUSTIFICATION|
 --------|-------------|
---|It is not as safe as the first design as here we use the wired controller system here  and here we need to stay near to the robot. It is bit difficult to use as we are using the forklift system here and all objects cant be lifted using forklift system.There is no much difficulty in moving the machine can be dismantle and moved.
+--|It is not as safe as the first design as the frame might collapse and cause damage to the boxes or other parts here we use the wired controller system. As it is a wired controlled system we can`t access the system remotely  . It is bit difficult to use as we are using the forklift system here and all objects cant be lifted using forklift system. As this is a stationary forklift it can`t be moved.
 
 
 DESIGN-4|JUSTIFICATION|
 --------|-------------|
---|In this design we are using RC controller as we are operating the robot with some distance. It is bit difficult to use as we are using the pully system here which should recognise the boxes ,should be move up and down .It is hard to be moved.The parts which we use can be available easily and they don’t cost much.There is no much difficulty in moving the machine can be dismantle and moved.|
+--|In this design we are using Bluetooth Module and we are operating the robot with some distance. It is bit difficult to use as we are using the pulley system here which should accurately drop down at the box and pick it. If the given boxes are too heavy the system or the pulley string may breakdown and cause damage .It is hard to be moved.The parts which we use can be available easily and they don’t cost much.There is no much difficulty in moving the machine can be dismantled and moved.|
 
 
 
