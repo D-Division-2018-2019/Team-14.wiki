@@ -51,7 +51,7 @@ DESIGN-1|JUSTIFICATION|
 
 DESIGN-3|JUSTIFICATION|
 --------|-------------|
---|It is not as safe as the first design as the frame might collapse and cause damage to the boxes or other parts here we use the wired controller system. As it is a wired controlled system we can`t access the system remotely  . It is bit difficult to use as we are using the forklift system here and all objects cant be lifted using forklift system. As this is a stationary forklift it can`t be moved.
+--|It is not as safe as the first design as the frame might collapse and cause damage to the boxes or other parts here we use the wired controller system. As it is a wired controlled system we can`t access the system remotely . It is bit difficult to use as we are using the forklift system here and all objects can't be lifted using forklift system. As this is a stationary forklift it can`t be moved.
 
 
 DESIGN-4|JUSTIFICATION|
