@@ -17,8 +17,8 @@ WEIGHTAGE TABLE -
 SL.NO| OBJECTIVE | WEIGHTAGE|
 -----|-----------|----------|
 1|Safety|9|
-2|Portability|6|
-3|User friendly|8|
+2|User friendly|8|
+3|Portability|6|
 4|Cost|5|
 
 
@@ -28,12 +28,12 @@ PUGH CHART -
 OBJECTIVE|DESIGN-1|DESIGN-2|DESIGN-3|DESIGN-4|
 ---------|--------|--------|--------|--------|
 Safety|+|DATUM|0|+
-PORTABILITY| +|DATUM|+|+|
+PORTABILITY| +|DATUM|-|-|
 USER FRIENDLY|  +|DATUM|-|--|
 Cost|+|DATUM|--|++|
-+SCORE|    |DATUM|18|16| 
--SCORE|    28|  DATUM    |6|25|            
-TOTAL SCORE|28|DATUM  |-12|9|
++SCORE|    |DATUM|0|19| 
+-SCORE|    28|  DATUM    |0|19|            
+TOTAL SCORE|28|DATUM  |0|0|
 
 
 From the PUGH CHART - 
@@ -56,7 +56,7 @@ DESIGN-3|JUSTIFICATION|
 
 DESIGN-4|JUSTIFICATION|
 --------|-------------|
---|In this design we are using Bluetooth Module and we are operating the robot with some distance. It is bit difficult to use as we are using the pulley system here which should accurately drop down at the box and pick it. If the given boxes are too heavy the system or the pulley string may breakdown and cause damage .It is hard to be moved.The parts which we use can be available easily and they don’t cost much.There is no much difficulty in moving the machine can be dismantled and moved.|
+--|In this design we are using Bluetooth Module and we are operating the robot with some distance. Here we use Slider mechanism to pick the object and move either left right. If the given boxes are too heavy the frame or the pulley string may breakdown and cause damage .It is hard to be moved as it containes a fixed frame. The parts which we use can be available easily and they don’t cost much.
 
 
 
