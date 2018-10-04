@@ -97,8 +97,7 @@ In this design we make use of a fork to lift the object from the conveyor belt a
 _**Design-2**_
 
 
-![1](https://user-images.githubusercontent.com/42384936/46491790-503a1c00-c829-11e8-8864-6a8f3fa105f8.jpg)
-
+![screenshot 25](https://user-images.githubusercontent.com/42384936/46492705-f5ee8a80-c82b-11e8-8002-3cd07071edfb.png)
 
 
 
@@ -110,7 +109,10 @@ This design consists of Hydraulic Mechanism which will control the up and down m
 
 _**Design-3**_
 
-![2](https://user-images.githubusercontent.com/42384936/45924355-b49cd780-bf1b-11e8-8040-cccbe7d25f67.jpg)
+![screenshot 26](https://user-images.githubusercontent.com/42384936/46492740-128ac280-c82c-11e8-89d3-06f8153484a2.png)
+
+
+
 
 Here we make use of the slider mechanism. Here we don`t use any arm, instead we make use of pulley attached with and end effector to grip the box and lift it. The pulley is attached to the frame as shown in the figure. Bluetooth Controlled.
 
