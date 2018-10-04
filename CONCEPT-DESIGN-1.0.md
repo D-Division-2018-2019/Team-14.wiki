@@ -85,21 +85,24 @@ FEASIBLE MEANS THROUGH WHICH WE CAN ACHIEVE THE TASK
 _**Design-1**_
 
 
+![3](https://user-images.githubusercontent.com/42384936/46491711-15d07f00-c829-11e8-9d15-70cef16caaff.jpg)
 
 
-![1](https://user-images.githubusercontent.com/42384936/45924347-81f2df00-bf1b-11e8-89c8-be2a3767c3ae.jpg)
 
+In this design we make use of a fork to lift the object from the conveyor belt and place it where ever required. The fork is clipped to the piller which can slide vertically up and down to pick or place the object respectively. BlueTooth controlled.
 
-This design consists of Hydraulic Mechanism which will control the up and down movement of the arm. It has an end effector attached to it to grip the boxes from the conveyor belt. Most of the arm movements are controlled by the DC Motors. It is Wifi controlled.
 
 
 
 _**Design-2**_
 
 
-![3](https://user-images.githubusercontent.com/42384936/45924353-a2bb3480-bf1b-11e8-9eae-f21b98c690bb.jpg)
+![1](https://user-images.githubusercontent.com/42384936/46491790-503a1c00-c829-11e8-8864-6a8f3fa105f8.jpg)
 
-In this design we make use of a fork to lift the object from the conveyor belt and place it where ever required. The fork is clipped to the piller which can slide vertically up and down to pick or place the object respectively. BlueTooth controlled.
+
+
+
+This design consists of Hydraulic Mechanism which will control the up and down movement of the arm. It has an end effector attached to it to grip the boxes from the conveyor belt. Most of the arm movements are controlled by the DC Motors. It is Wifi controlled.
 
 
 
