@@ -9,8 +9,8 @@
 
 # Flow chart  
 
+![screenshot 32](https://user-images.githubusercontent.com/42384936/46901116-21781180-cecb-11e8-8d5e-1fd50c488283.png)
 
-![screenshot 28](https://user-images.githubusercontent.com/42384936/46900576-f2a96d80-cec1-11e8-92cb-4502ef3675dd.png)
 
 
 # BOM
