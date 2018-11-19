@@ -84,8 +84,7 @@ FEASIBLE MEANS THROUGH WHICH WE CAN ACHIEVE THE TASK
 
 _**Design-1**_
 
-
-![3](https://user-images.githubusercontent.com/42384936/46491711-15d07f00-c829-11e8-9d15-70cef16caaff.jpg)
+![screenshot 42](https://user-images.githubusercontent.com/42384936/48722072-358cfc80-ec49-11e8-9620-db1c852d1b16.png)
 
 
 
@@ -122,6 +121,8 @@ _**Design-4**_
 
 ![img-20180924-wa0001](https://user-images.githubusercontent.com/42384936/45966911-05aae980-c04a-11e8-9da0-17f4663c46dc.jpg)
 
+
+It uses slider mechanism for its movement.
 
 
 
