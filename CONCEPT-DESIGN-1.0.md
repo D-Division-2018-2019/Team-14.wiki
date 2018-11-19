@@ -122,7 +122,8 @@ _**Design-4**_
 ![img-20180924-wa0001](https://user-images.githubusercontent.com/42384936/45966911-05aae980-c04a-11e8-9da0-17f4663c46dc.jpg)
 
 
-It uses slider mechanism for its movement.
+In this design we are using Bluetooth Module and we are operating the robot with some distance. Here we use Slider mechanism to pick the object and move either left right. If the given boxes are too heavy the frame or the pulley string may breakdown and cause damage .It is hard to be moved as it containes a fixed frame. The parts which we use can be available easily and they don’t cost much.
+
 
 
 
