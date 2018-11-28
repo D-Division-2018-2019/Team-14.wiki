@@ -21,9 +21,12 @@
 
 Circuit Diagram
 
-![screenshot 30](https://user-images.githubusercontent.com/42384936/46900779-4bc6d080-cec5-11e8-97a5-a74120f02d0d.png)
+![screenshot 44](https://user-images.githubusercontent.com/42384936/49172595-89919280-f367-11e8-97d0-228885da1fd1.png)
 
 
 
+### SPRINT 1
+
+![img-20181128-wa0013](https://user-images.githubusercontent.com/42384936/49172752-e2f9c180-f367-11e8-9a0a-9da4929c7836.jpg)
 
 
