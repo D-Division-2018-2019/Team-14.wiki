@@ -1,6 +1,10 @@
 ### FLOW CHART 
 
 
+![screenshot 50](https://user-images.githubusercontent.com/42384936/49464734-bc350280-f821-11e8-91a0-fd76264e262b.png)
+
+
+
 
 
 
@@ -10,6 +14,11 @@
 
 
 ### Bill of Materials
+
+
+
+![screenshot 46](https://user-images.githubusercontent.com/42384936/49464761-d8d13a80-f821-11e8-835c-33029c4680a1.png)
+
 
 
 
@@ -42,8 +51,5 @@
 
 
 
-### CONVEYOR  BELT
 
 
-
-![img-20181128-wa0018](https://user-images.githubusercontent.com/42384936/49174433-58679100-f36c-11e8-84e9-67ce5b1d8f6a.jpg)
