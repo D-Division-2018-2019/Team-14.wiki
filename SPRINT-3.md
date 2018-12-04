@@ -33,6 +33,9 @@
 
 ### CIRCUIT DIAGRAM 
 
+![screenshot 44](https://user-images.githubusercontent.com/42384936/49466590-7af32180-f826-11e8-83c0-2528e6cd33f7.png)
+
+
 
 
 
