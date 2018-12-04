@@ -1,3 +1,15 @@
+# PLANNING PHASE 
+
+1.	The identified sub system for this sprint is “”
+
+2.	The Servo motor is used to rotate the grippers, so that they can pick the boxes from the conveyor belt and place them at the required place.
+
+
+
+
+
+
+
 ### FLOW CHART 
 
 
