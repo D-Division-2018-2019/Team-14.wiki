@@ -1,3 +1,8 @@
+# PLANNING PHASE 
+
+1.	The identified sub system for this sprint is “CONVEYOR BELT”
+
+2.	The Boxes are carried by the conveyor belt from which the gripper picks them 
 ### FLOW CHART 
 
 
