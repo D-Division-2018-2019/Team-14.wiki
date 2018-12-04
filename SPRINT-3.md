@@ -1,0 +1,53 @@
+### FLOW CHART 
+
+
+![screenshot 51](https://user-images.githubusercontent.com/42384936/49465063-a1af5900-f822-11e8-918d-d98ed25a97f7.png)
+
+
+
+
+
+
+
+
+
+
+
+
+### BILL OF MATERIALS 
+
+
+![screenshot 47](https://user-images.githubusercontent.com/42384936/49465081-ae33b180-f822-11e8-9aa0-25dc327aa601.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+### CIRCUIT DIAGRAM 
+
+
+
+
+### SPRINT 3
+
+
+![img-20181128-wa0018](https://user-images.githubusercontent.com/42384936/49174433-58679100-f36c-11e8-84e9-67ce5b1d8f6a.jpg)
+
+
+
+### 3D Modelling 
+
+
+
+
+
+
+
